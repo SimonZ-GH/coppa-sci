@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Coppa del Mondo Sci</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --primary: #0f172a;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --badge-dh: #b91c1c;
+      --badge-sg: #c2410c;
+      --badge-gs: #0369a1;
+      --badge-sl: #047857;
+      --badge-other: #475569;
+      --cancelled-bg: #fef2f2;
+      --cancelled-text: #991b1b;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 84px;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 16px 16px 14px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    header p {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 14px;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .pill {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 11px 12px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .subtabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .subtabs::-webkit-scrollbar { display: none; }
+    .subpill {
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .subpill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+    }
+    .card.clickable {
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.1s ease;
+    }
+    .card.clickable:active {
+      transform: scale(0.99);
+      border-color: var(--accent);
+    }
+    .card.cancelled {
+      background: var(--cancelled-bg);
+      border-color: #fecaca;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+    }
+    .race-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+    .race-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .race-sub {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .badge {
+      display: inline-block;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 7px;
+      background: var(--badge-other);
+    }
+    .DH { background: var(--badge-dh); }
+    .SG { background: var(--badge-sg); }
+    .GS { background: var(--badge-gs); }
+    .SL { background: var(--badge-sl); }
+    .status-chip {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #fee2e2;
+      color: var(--cancelled-text);
+    }
+    .race-time {
+      text-align: right;
+      min-width: 68px;
+      flex-shrink: 0;
+    }
+    .race-time .hour {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .race-time .date {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .podium-strip {
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .winner {
+      font-weight: 600;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .cta-top30 {
+      color: var(--accent);
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 11px 10px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+    }
+    th {
+      background: #f8fafc;
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    tr:last-child td { border-bottom: none; }
+    .pos { font-weight: 800; width: 38px; text-align: center; }
+    .time { text-align: right; font-variant-numeric: tabular-nums; font-size: 14px; white-space: nowrap; color: var(--muted); }
+    .pts { font-weight: 800; text-align: right; color: var(--accent); width: 48px; }
+    .nat { font-size: 11px; color: var(--muted); font-weight: 700; margin-left: 5px; }
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: flex;
+      height: 66px;
+      z-index: 30;
+    }
+    nav button {
+      flex: 1;
+      border: none;
+      background: transparent;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    nav button.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 28px 14px;
+      font-size: 15px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    /* Finestra dettaglio Top 30 */
+    dialog {
+      width: 100%;
+      max-width: 640px;
+      max-height: 90vh;
+      border: none;
+      border-radius: 18px 18px 0 0;
+      padding: 0;
+      margin: auto auto 0 auto;
+      background: var(--bg);
+      box-shadow: 0 -10px 40px rgba(15, 23, 42, 0.25);
+    }
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.55);
+    }
+    .modal-head {
+      background: var(--primary);
+      color: #fff;
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    .modal-head h2 {
+      margin: 0;
+      font-size: 18px;
+    }
+    .modal-head p {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .modal-close {
+      border: none;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 18px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .modal-body {
+      padding: 12px 12px 24px;
+      overflow-y: auto;
+      max-height: calc(90vh - 74px);
+    }
+    .fis-link {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    @media (min-width: 660px) {
+      dialog {
+        border-radius: 16px;
+        margin: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Coppa del Mondo Sci</h1>
+    <p id="subtitle">Caricamento dati...</p>
+  </header>
+
+  <main class="container">
+    <div class="tabs">
+      <button class="pill active" id="btn-F" onclick="setGender('F')">Donne</button>
+      <button class="pill" id="btn-M" onclick="setGender('M')">Uomini</button>
+    </div>
+
+    <div id="view-calendar">
+      <div class="subtabs">
+        <button class="subpill active" id="cal-upcoming" onclick="setCalFilter('upcoming')">Prossime</button>
+        <button class="subpill" id="cal-completed" onclick="setCalFilter('completed')">Concluse e Risultati</button>
+      </div>
+      <div id="calendar-list"></div>
+    </div>
+
+    <div id="view-standings" style="display:none;">
+      <div class="subtabs" id="disc-tabs"></div>
+      <div id="standings-table"></div>
+    </div>
+  </main>
+
+  <dialog id="race-modal">
+    <div class="modal-head">
+      <div>
+        <h2 id="modal-title">Risultati gara</h2>
+        <p id="modal-sub"></p>
+      </div>
+      <button class="modal-close" type="button" aria-label="Chiudi" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </dialog>
+
+  <nav>
+    <button class="active" id="nav-calendar" onclick="setView('calendar')">📅 Calendario</button>
+    <button id="nav-standings" onclick="setView('standings')">🏆 Classifiche</button>
+  </nav>
+
+  <script>
+    let APP_DATA = null;
+    let currentView = 'calendar';
+    let currentGender = 'F';
+    let currentCalFilter = 'upcoming';
+    let currentDisc = 'Generale';
+    const disciplines = ['Generale', 'Discesa', 'Super-G', 'Gigante', 'Slalom'];
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatDate(iso) {
+      const [, m, d] = iso.split('-');
+      return `${d}/${m}`;
+    }
+
+    function formatLastUpdated(iso) {
+      if (!iso) return '';
+      const dt = new Date(iso);
+      if (Number.isNaN(dt.getTime())) return '';
+      return dt.toLocaleString('it-IT', {
+        day: '2-digit',
+        month: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+
+    function setView(view) {
+      currentView = view;
+      document.getElementById('view-calendar').style.display = view === 'calendar' ? 'block' : 'none';
+      document.getElementById('view-standings').style.display = view === 'standings' ? 'block' : 'none';
+      document.getElementById('nav-calendar').classList.toggle('active', view === 'calendar');
+      document.getElementById('nav-standings').classList.toggle('active', view === 'standings');
+      render();
+    }
+
+    function setGender(gender) {
+      currentGender = gender;
+      document.getElementById('btn-F').classList.toggle('active', gender === 'F');
+      document.getElementById('btn-M').classList.toggle('active', gender === 'M');
+      render();
+    }
+
+    function setCalFilter(filter) {
+      currentCalFilter = filter;
+      document.getElementById('cal-upcoming').classList.toggle('active', filter === 'upcoming');
+      document.getElementById('cal-completed').classList.toggle('active', filter === 'completed');
+      render();
+    }
+
+    function setDisc(disc) {
+      currentDisc = disc;
+      render();
+    }
+
+    function openRaceModal(raceId) {
+      const race = APP_DATA && APP_DATA.calendar.find(r => String(r.id) === String(raceId));
+      if (!race) return;
+      const modal = document.getElementById('race-modal');
+      document.getElementById('modal-title').textContent = `${race.location} (${race.country})`;
+      const genderLabel = race.gender === 'F' ? 'Donne' : 'Uomini';
+      document.getElementById('modal-sub').textContent =
+        `${race.discipline} ${genderLabel} · ${formatDate(race.date)}`;
+
+      const results = race.results || [];
+      let html = '';
+      if (!results.length) {
+        html = '<div class="empty">Risultati dettagliati non ancora disponibili.</div>';
+      } else {
+        html = `
+          <table>
+            <thead>
+              <tr>
+                <th class="pos">#</th>
+                <th>Atleta</th>
+                <th style="text-align:right">Tempo</th>
+                <th style="text-align:right">Pt</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${results.map(row => `
+                <tr>
+                  <td class="pos">${esc(row.pos)}</td>
+                  <td>${esc(row.name)}<span class="nat">${esc(row.country)}</span></td>
+                  <td class="time">${esc(row.time || row.totalTime || '')}</td>
+                  <td class="pts">${esc(row.points)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+      if (race.resultsUrl) {
+        html += `<a class="fis-link" href="${esc(race.resultsUrl)}" target="_blank" rel="noopener noreferrer">Apri pagina ufficiale FIS ↗</a>`;
+      }
+      document.getElementById('modal-body').innerHTML = html;
+      modal.showModal();
+    }
+
+    function closeModal() {
+      document.getElementById('race-modal').close();
+    }
+
+    document.getElementById('race-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'race-modal') closeModal();
+    });
+
+    function render() {
+      if (!APP_DATA) return;
+      const upd = formatLastUpdated(APP_DATA.meta && APP_DATA.meta.lastUpdated);
+      const season = (APP_DATA.meta && APP_DATA.meta.season) || '';
+      document.getElementById('subtitle').textContent =
+        upd ? `Stagione ${season} · Agg. ${upd}` : `Stagione ${season}`;
+
+      if (currentView === 'calendar') {
+        let list = APP_DATA.calendar.filter(r => r.gender === currentGender);
+        if (currentCalFilter === 'upcoming') {
+          list = list.filter(r => r.status !== 'completed');
+        } else {
+          list = list.filter(r => r.status === 'completed').reverse();
+        }
+
+        const container = document.getElementById('calendar-list');
+        if (!list.length) {
+          container.innerHTML = `<div class="empty">${
+            currentCalFilter === 'upcoming'
+              ? 'Nessuna gara in programma.'
+              : 'Nessuna gara conclusa.'
+          }</div>`;
+          return;
+        }
+
+        container.innerHTML = list.map(r => {
+          const isCancelled = r.status === 'cancelled';
+          const hasResults = r.status === 'completed' && Array.isArray(r.results) && r.results.length > 0;
+          const winner = hasResults ? r.results[0] : null;
+          const badgeCls = ['DH', 'SG', 'GS', 'SL'].includes(r.disciplineCode) ? r.disciplineCode : '';
+          const tag = hasResults ? 'button' : 'div';
+          const clickAttr = hasResults ? `type="button" onclick="openRaceModal('${esc(r.id)}')"` : '';
+          return `
+            <${tag} class="card ${hasResults ? 'clickable' : ''} ${isCancelled ? 'cancelled' : ''}" ${clickAttr}>
+              <div class="card-top">
+                <div class="race-meta">
+                  <div class="race-title">
+                    <span class="badge ${badgeCls}">${esc(r.disciplineCode)}</span>
+                    <span>${esc(r.location)}</span>
+                    ${isCancelled ? '<span class="status-chip">Annullata</span>' : ''}
+                  </div>
+                  <div class="race-sub">${esc(r.discipline)} (${esc(r.country)})</div>
+                </div>
+                <div class="race-time">
+                  <div class="hour">${isCancelled ? '—' : esc(r.time)}</div>
+                  <div class="date">${formatDate(r.date)}</div>
+                </div>
+              </div>
+              ${winner ? `
+                <div class="podium-strip">
+                  <span class="winner">🥇 ${esc(winner.name)} <span class="nat">${esc(winner.country)}</span></span>
+                  <span class="cta-top30">Top ${r.results.length} ›</span>
+                </div>
+              ` : ''}
+            </${tag}>
+          `;
+        }).join('');
+      } else {
+        document.getElementById('disc-tabs').innerHTML = disciplines.map(d => `
+          <button class="subpill ${d === currentDisc ? 'active' : ''}" onclick="setDisc('${d}')">${d}</button>
+        `).join('');
+
+        const rows = (APP_DATA.standings[currentGender] && APP_DATA.standings[currentGender][currentDisc]) || [];
+        const container = document.getElementById('standings-table');
+        if (!rows.length) {
+          container.innerHTML = '<div class="empty">Classifica non ancora disponibile.</div>';
+          return;
+        }
+        container.innerHTML = `
+          <table>
+            <thead>
+              <tr><th class="pos">#</th><th>Atleta</th><th style="text-align:right">Punti</th></tr>
+            </thead>
+            <tbody>
+              ${rows.map(row => `
+                <tr>
+                  <td class="pos">${esc(row.pos)}</td>
+                  <td>${esc(row.name)}<span class="nat">${esc(row.country)}</span></td>
+                  <td class="pts">${esc(row.points)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      }
+    }
+
+    fetch(`./data.json?t=${Date.now()}`)
+      .then(r => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(d => { APP_DATA = d; render(); })
+      .catch(() => {
+        document.getElementById('subtitle').textContent = 'Errore: apri tramite server locale o GitHub Pages';
+      });
+  </script>
+</body>
+</html>

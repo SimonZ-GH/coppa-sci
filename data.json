@@ -1,0 +1,7127 @@
+{
+  "meta": {
+    "season": "2026/2027",
+    "lastUpdated": "2026-12-20T10:19+01:00",
+    "source": "fis-ski.com"
+  },
+  "calendar": [
+    {
+      "id": "131577",
+      "gender": "F",
+      "date": "2026-10-24",
+      "time": "10:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Soelden",
+      "country": "AUT",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131577",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "time": "2:14.82",
+          "totalTime": "2:14.82",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "time": "+0.01",
+          "totalTime": "2:14.83",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+0.52",
+          "totalTime": "2:15.34",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "time": "+0.63",
+          "totalTime": "2:15.45",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "time": "+0.72",
+          "totalTime": "2:15.54",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "time": "+0.81",
+          "totalTime": "2:15.63",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "time": "+0.83",
+          "totalTime": "2:15.65",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "time": "+1.01",
+          "totalTime": "2:15.83",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Franziska Gritsch",
+          "country": "AUT",
+          "time": "+1.12",
+          "totalTime": "2:15.94",
+          "points": 29
+        },
+        {
+          "pos": 9,
+          "name": "Maryna Gasienica-Daniel",
+          "country": "POL",
+          "time": "+1.12",
+          "totalTime": "2:15.94",
+          "points": 29
+        },
+        {
+          "pos": 11,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "time": "+1.35",
+          "totalTime": "2:16.17",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Estelle Alphand",
+          "country": "SWE",
+          "time": "+1.50",
+          "totalTime": "2:16.32",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+1.61",
+          "totalTime": "2:16.43",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Elisabeth Bocock",
+          "country": "USA",
+          "time": "+1.62",
+          "totalTime": "2:16.44",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Hilma Loevblom",
+          "country": "SWE",
+          "time": "+1.65",
+          "totalTime": "2:16.47",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Nina O'Brien",
+          "country": "USA",
+          "time": "+1.69",
+          "totalTime": "2:16.51",
+          "points": 15
+        },
+        {
+          "pos": 16,
+          "name": "Mina Fuerst Holtmann",
+          "country": "NOR",
+          "time": "+1.69",
+          "totalTime": "2:16.51",
+          "points": 15
+        },
+        {
+          "pos": 18,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "time": "+1.73",
+          "totalTime": "2:16.55",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "time": "+1.77",
+          "totalTime": "2:16.59",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "time": "+1.92",
+          "totalTime": "2:16.74",
+          "points": 11
+        },
+        {
+          "pos": 20,
+          "name": "Thea Louise Stjernesund",
+          "country": "NOR",
+          "time": "+1.92",
+          "totalTime": "2:16.74",
+          "points": 11
+        },
+        {
+          "pos": 22,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "time": "+1.97",
+          "totalTime": "2:16.79",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Petra Vlhova",
+          "country": "SVK",
+          "time": "+2.08",
+          "totalTime": "2:16.90",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Simone Wild",
+          "country": "SUI",
+          "time": "+2.10",
+          "totalTime": "2:16.92",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "time": "+2.15",
+          "totalTime": "2:16.97",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "time": "+2.16",
+          "totalTime": "2:16.98",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Britt Richardson",
+          "country": "CAN",
+          "time": "+2.29",
+          "totalTime": "2:17.11",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Vanessa Kasper",
+          "country": "SUI",
+          "time": "+2.79",
+          "totalTime": "2:17.61",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Alice Pazzaglia",
+          "country": "ITA",
+          "time": "+3.58",
+          "totalTime": "2:18.40",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "time": "+3.83",
+          "totalTime": "2:18.65",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "131578",
+      "gender": "M",
+      "date": "2026-10-25",
+      "time": "10:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Soelden",
+      "country": "AUT",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131578",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "1:44.72",
+          "totalTime": "1:44.72",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "+0.48",
+          "totalTime": "1:45.20",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "+0.49",
+          "totalTime": "1:45.21",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "River Radamus",
+          "country": "USA",
+          "time": "+0.82",
+          "totalTime": "1:45.54",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "time": "+0.86",
+          "totalTime": "1:45.58",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Fabian Gratz",
+          "country": "GER",
+          "time": "+0.95",
+          "totalTime": "1:45.67",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+1.08",
+          "totalTime": "1:45.80",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Eirik Hystad Solberg",
+          "country": "NOR",
+          "time": "+1.09",
+          "totalTime": "1:45.81",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Leo Anguenot",
+          "country": "FRA",
+          "time": "+1.10",
+          "totalTime": "1:45.82",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Patrick Feurstein",
+          "country": "AUT",
+          "time": "+1.11",
+          "totalTime": "1:45.83",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Stefan Brennsteiner",
+          "country": "AUT",
+          "time": "+1.21",
+          "totalTime": "1:45.93",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Freddy Carrick-Smith",
+          "country": "GBR",
+          "time": "+1.26",
+          "totalTime": "1:45.98",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Thibaut Favrot",
+          "country": "FRA",
+          "time": "+1.40",
+          "totalTime": "1:46.12",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Rasmus Bakkevig",
+          "country": "NOR",
+          "time": "+1.46",
+          "totalTime": "1:46.18",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Anton Grammel",
+          "country": "GER",
+          "time": "+1.54",
+          "totalTime": "1:46.26",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "time": "+1.57",
+          "totalTime": "1:46.29",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "time": "+1.58",
+          "totalTime": "1:46.30",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Zan Kranjec",
+          "country": "SLO",
+          "time": "+1.59",
+          "totalTime": "1:46.31",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Filip Zubcic",
+          "country": "CRO",
+          "time": "+1.66",
+          "totalTime": "1:46.38",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Sam Maes",
+          "country": "BEL",
+          "time": "+1.72",
+          "totalTime": "1:46.44",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Alexander Schmid",
+          "country": "GER",
+          "time": "+1.78",
+          "totalTime": "1:46.50",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+1.84",
+          "totalTime": "1:46.56",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Thomas Tumler",
+          "country": "SUI",
+          "time": "+1.89",
+          "totalTime": "1:46.61",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Alban Elezi Cannaferina",
+          "country": "FRA",
+          "time": "+2.13",
+          "totalTime": "1:46.85",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Lenz Haechler",
+          "country": "SUI",
+          "time": "+2.14",
+          "totalTime": "1:46.86",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Hans Grahl-Madsen",
+          "country": "NOR",
+          "time": "+8.30",
+          "totalTime": "1:53.02",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "id": "131579",
+      "gender": "F",
+      "date": "2026-11-14",
+      "time": "10:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Levi",
+      "country": "FIN",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131579",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "1:52.62",
+          "totalTime": "1:52.62",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "time": "+0.43",
+          "totalTime": "1:53.05",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "time": "+0.50",
+          "totalTime": "1:53.12",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "time": "+0.83",
+          "totalTime": "1:53.45",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "time": "+1.08",
+          "totalTime": "1:53.70",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "time": "+1.23",
+          "totalTime": "1:53.85",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "time": "+1.49",
+          "totalTime": "1:54.11",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Madison Hoffman",
+          "country": "AUS",
+          "time": "+1.73",
+          "totalTime": "1:54.35",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Katharina Huber",
+          "country": "AUT",
+          "time": "+1.89",
+          "totalTime": "1:54.51",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "time": "+1.92",
+          "totalTime": "1:54.54",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "time": "+2.11",
+          "totalTime": "1:54.73",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Dzenifera Germane",
+          "country": "LAT",
+          "time": "+2.15",
+          "totalTime": "1:54.77",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "time": "+2.22",
+          "totalTime": "1:54.84",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Aline Hoepli",
+          "country": "SUI",
+          "time": "+2.29",
+          "totalTime": "1:54.91",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+2.40",
+          "totalTime": "1:55.02",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Petra Vlhova",
+          "country": "SVK",
+          "time": "+2.43",
+          "totalTime": "1:55.05",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "time": "+2.60",
+          "totalTime": "1:55.22",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "time": "+2.71",
+          "totalTime": "1:55.33",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Beatrice Sola",
+          "country": "ITA",
+          "time": "+2.86",
+          "totalTime": "1:55.48",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "time": "+2.89",
+          "totalTime": "1:55.51",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Charlotte Lingg",
+          "country": "LIE",
+          "time": "+2.90",
+          "totalTime": "1:55.52",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Laurence St-Germain",
+          "country": "CAN",
+          "time": "+3.43",
+          "totalTime": "1:56.05",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Valentina Rings-Wanner",
+          "country": "AUT",
+          "time": "+3.45",
+          "totalTime": "1:56.07",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Martina Peterlini",
+          "country": "ITA",
+          "time": "+3.51",
+          "totalTime": "1:56.13",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Franziska Gritsch",
+          "country": "AUT",
+          "time": "+3.60",
+          "totalTime": "1:56.22",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Caitlin Mcfarlane",
+          "country": "FRA",
+          "time": "+3.81",
+          "totalTime": "1:56.43",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "time": "+3.90",
+          "totalTime": "1:56.52",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "131580",
+      "gender": "M",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Levi",
+      "country": "FIN",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131580",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "1:48.04",
+          "totalTime": "1:48.04",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Clement Noel",
+          "country": "FRA",
+          "time": "+0.56",
+          "totalTime": "1:48.60",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "+0.73",
+          "totalTime": "1:48.77",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "time": "+0.86",
+          "totalTime": "1:48.90",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+0.87",
+          "totalTime": "1:48.91",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Paco Rassat",
+          "country": "FRA",
+          "time": "+0.89",
+          "totalTime": "1:48.93",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "time": "+1.10",
+          "totalTime": "1:49.14",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "time": "+1.29",
+          "totalTime": "1:49.33",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Samuel Kolega",
+          "country": "CRO",
+          "time": "+1.31",
+          "totalTime": "1:49.35",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Albert Popov",
+          "country": "BUL",
+          "time": "+1.51",
+          "totalTime": "1:49.55",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Oscar Andreas Sandvik",
+          "country": "NOR",
+          "time": "+1.78",
+          "totalTime": "1:49.82",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "time": "+1.86",
+          "totalTime": "1:49.90",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Linus Strasser",
+          "country": "GER",
+          "time": "+1.95",
+          "totalTime": "1:49.99",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Shiro Aihara",
+          "country": "JPN",
+          "time": "+1.96",
+          "totalTime": "1:50.00",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Billy Major",
+          "country": "GBR",
+          "time": "+2.16",
+          "totalTime": "1:50.20",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Daniel Yule",
+          "country": "SUI",
+          "time": "+2.17",
+          "totalTime": "1:50.21",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Gustav Wissting",
+          "country": "SWE",
+          "time": "+2.29",
+          "totalTime": "1:50.33",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Timon Haugan",
+          "country": "NOR",
+          "time": "+2.31",
+          "totalTime": "1:50.35",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+2.35",
+          "totalTime": "1:50.39",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Auguste Aulnette",
+          "country": "FRA",
+          "time": "+2.65",
+          "totalTime": "1:50.69",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Liam Wallace",
+          "country": "CAN",
+          "time": "+3.11",
+          "totalTime": "1:51.15",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Johannes Strolz",
+          "country": "AUT",
+          "time": "+3.33",
+          "totalTime": "1:51.37",
+          "points": 9
+        }
+      ]
+    },
+    {
+      "id": "131581",
+      "gender": "F",
+      "date": "2026-11-21",
+      "time": "10:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Gurgl",
+      "country": "AUT",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131581",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "time": "1:45.47",
+          "totalTime": "1:45.47",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "time": "+0.27",
+          "totalTime": "1:45.74",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "time": "+0.30",
+          "totalTime": "1:45.77",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+0.39",
+          "totalTime": "1:45.86",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "time": "+0.93",
+          "totalTime": "1:46.40",
+          "points": 45
+        },
+        {
+          "pos": 5,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "time": "+0.93",
+          "totalTime": "1:46.40",
+          "points": 45
+        },
+        {
+          "pos": 7,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "time": "+1.03",
+          "totalTime": "1:46.50",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+1.05",
+          "totalTime": "1:46.52",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "time": "+1.06",
+          "totalTime": "1:46.53",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Dzenifera Germane",
+          "country": "LAT",
+          "time": "+1.11",
+          "totalTime": "1:46.58",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "time": "+1.20",
+          "totalTime": "1:46.67",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "time": "+1.45",
+          "totalTime": "1:46.92",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "time": "+1.72",
+          "totalTime": "1:47.19",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Caitlin Mcfarlane",
+          "country": "FRA",
+          "time": "+1.93",
+          "totalTime": "1:47.40",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Selina Egloff",
+          "country": "SUI",
+          "time": "+1.98",
+          "totalTime": "1:47.45",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Katie Hensien",
+          "country": "USA",
+          "time": "+2.02",
+          "totalTime": "1:47.49",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Eliane Christen",
+          "country": "SUI",
+          "time": "+2.04",
+          "totalTime": "1:47.51",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "time": "+2.15",
+          "totalTime": "1:47.62",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Aline Hoepli",
+          "country": "SUI",
+          "time": "+2.25",
+          "totalTime": "1:47.72",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Martina Dubovska",
+          "country": "CZE",
+          "time": "+2.70",
+          "totalTime": "1:48.17",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Cornelia Oehlund",
+          "country": "SWE",
+          "time": "+2.74",
+          "totalTime": "1:48.21",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Charlotte Lingg",
+          "country": "LIE",
+          "time": "+2.80",
+          "totalTime": "1:48.27",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Liv Moritz",
+          "country": "USA",
+          "time": "+3.05",
+          "totalTime": "1:48.52",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "time": "+3.55",
+          "totalTime": "1:49.02",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "131582",
+      "gender": "M",
+      "date": "2026-11-22",
+      "time": "10:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Gurgl",
+      "country": "AUT",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131582",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Timon Haugan",
+          "country": "NOR",
+          "time": "1:42.55",
+          "totalTime": "1:42.55",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Eirik Hystad Solberg",
+          "country": "NOR",
+          "time": "+0.60",
+          "totalTime": "1:43.15",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "time": "+0.88",
+          "totalTime": "1:43.43",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "time": "+1.00",
+          "totalTime": "1:43.55",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Michael Matt",
+          "country": "AUT",
+          "time": "+1.11",
+          "totalTime": "1:43.66",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Samuel Kolega",
+          "country": "CRO",
+          "time": "+1.26",
+          "totalTime": "1:43.81",
+          "points": 40
+        },
+        {
+          "pos": 6,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "time": "+1.26",
+          "totalTime": "1:43.81",
+          "points": 40
+        },
+        {
+          "pos": 8,
+          "name": "Laurie Taylor",
+          "country": "GBR",
+          "time": "+1.47",
+          "totalTime": "1:44.02",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Jett Seymour",
+          "country": "USA",
+          "time": "+1.50",
+          "totalTime": "1:44.05",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Steven Amiez",
+          "country": "FRA",
+          "time": "+1.54",
+          "totalTime": "1:44.09",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Clement Noel",
+          "country": "FRA",
+          "time": "+1.58",
+          "totalTime": "1:44.13",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "time": "+1.74",
+          "totalTime": "1:44.29",
+          "points": 22
+        },
+        {
+          "pos": 12,
+          "name": "Paco Rassat",
+          "country": "FRA",
+          "time": "+1.74",
+          "totalTime": "1:44.29",
+          "points": 22
+        },
+        {
+          "pos": 14,
+          "name": "Hans Grahl-Madsen",
+          "country": "NOR",
+          "time": "+1.86",
+          "totalTime": "1:44.41",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Auguste Aulnette",
+          "country": "FRA",
+          "time": "+1.88",
+          "totalTime": "1:44.43",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Daniel Yule",
+          "country": "SUI",
+          "time": "+1.89",
+          "totalTime": "1:44.44",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Antoine Azzolin",
+          "country": "FRA",
+          "time": "+1.92",
+          "totalTime": "1:44.47",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Linus Strasser",
+          "country": "GER",
+          "time": "+2.05",
+          "totalTime": "1:44.60",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Fabio Gstrein",
+          "country": "AUT",
+          "time": "+2.19",
+          "totalTime": "1:44.74",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "+2.29",
+          "totalTime": "1:44.84",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Sam Maes",
+          "country": "BEL",
+          "time": "+2.54",
+          "totalTime": "1:45.09",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Benjamin Ritchie",
+          "country": "USA",
+          "time": "+2.59",
+          "totalTime": "1:45.14",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Dominik Raschner",
+          "country": "AUT",
+          "time": "+2.61",
+          "totalTime": "1:45.16",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Tobias Kastlunger",
+          "country": "ITA",
+          "time": "+2.77",
+          "totalTime": "1:45.32",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Adrian Pertl",
+          "country": "AUT",
+          "time": "+2.88",
+          "totalTime": "1:45.43",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "131583",
+      "gender": "F",
+      "date": "2026-11-28",
+      "time": "15:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Killington",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131583",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "time": "2:03.02",
+          "totalTime": "2:03.02",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "time": "+0.11",
+          "totalTime": "2:03.13",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "time": "+0.54",
+          "totalTime": "2:03.56",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "time": "+0.67",
+          "totalTime": "2:03.69",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "time": "+0.91",
+          "totalTime": "2:03.93",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Jana Fritz",
+          "country": "GER",
+          "time": "+1.29",
+          "totalTime": "2:04.31",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "time": "+1.40",
+          "totalTime": "2:04.42",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Sophie Mathiou",
+          "country": "ITA",
+          "time": "+1.57",
+          "totalTime": "2:04.59",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Thea Louise Stjernesund",
+          "country": "NOR",
+          "time": "+1.60",
+          "totalTime": "2:04.62",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "time": "+1.66",
+          "totalTime": "2:04.68",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "time": "+1.68",
+          "totalTime": "2:04.70",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Maryna Gasienica-Daniel",
+          "country": "POL",
+          "time": "+1.72",
+          "totalTime": "2:04.74",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Mina Fuerst Holtmann",
+          "country": "NOR",
+          "time": "+1.83",
+          "totalTime": "2:04.85",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Nina O'Brien",
+          "country": "USA",
+          "time": "+1.90",
+          "totalTime": "2:04.92",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Dania Allenbach",
+          "country": "SUI",
+          "time": "+2.23",
+          "totalTime": "2:05.25",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "time": "+2.34",
+          "totalTime": "2:05.36",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "time": "+2.42",
+          "totalTime": "2:05.44",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Franziska Gritsch",
+          "country": "AUT",
+          "time": "+2.47",
+          "totalTime": "2:05.49",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+2.71",
+          "totalTime": "2:05.73",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "time": "+2.73",
+          "totalTime": "2:05.75",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Britt Richardson",
+          "country": "CAN",
+          "time": "+2.80",
+          "totalTime": "2:05.82",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "time": "+2.91",
+          "totalTime": "2:05.93",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+3.07",
+          "totalTime": "2:06.09",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Stephanie Brunner",
+          "country": "AUT",
+          "time": "+3.12",
+          "totalTime": "2:06.14",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "time": "+3.35",
+          "totalTime": "2:06.37",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Vanessa Kasper",
+          "country": "SUI",
+          "time": "+3.38",
+          "totalTime": "2:06.40",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "time": "+3.67",
+          "totalTime": "2:06.69",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Francesca Baruzzi Farriol",
+          "country": "ARG",
+          "time": "+6.45",
+          "totalTime": "2:09.47",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "131697",
+      "gender": "M",
+      "date": "2026-11-28",
+      "time": "20:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Copper Mountain, CO",
+      "country": "USA",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131697",
+      "results": []
+    },
+    {
+      "id": "131584",
+      "gender": "F",
+      "date": "2026-11-29",
+      "time": "17:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Killington",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131584",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "time": "1:40.93",
+          "totalTime": "1:40.93",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "time": "+0.09",
+          "totalTime": "1:41.02",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "time": "+0.59",
+          "totalTime": "1:41.52",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "time": "+0.87",
+          "totalTime": "1:41.80",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "time": "+1.42",
+          "totalTime": "1:42.35",
+          "points": 45
+        },
+        {
+          "pos": 5,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "time": "+1.42",
+          "totalTime": "1:42.35",
+          "points": 45
+        },
+        {
+          "pos": 7,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+1.52",
+          "totalTime": "1:42.45",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "time": "+1.73",
+          "totalTime": "1:42.66",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+1.93",
+          "totalTime": "1:42.86",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "time": "+1.95",
+          "totalTime": "1:42.88",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "time": "+2.03",
+          "totalTime": "1:42.96",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "time": "+2.23",
+          "totalTime": "1:43.16",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "time": "+2.40",
+          "totalTime": "1:43.33",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "time": "+2.41",
+          "totalTime": "1:43.34",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Eliane Christen",
+          "country": "SUI",
+          "time": "+2.47",
+          "totalTime": "1:43.40",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Cornelia Oehlund",
+          "country": "SWE",
+          "time": "+2.53",
+          "totalTime": "1:43.46",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "time": "+2.58",
+          "totalTime": "1:43.51",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Aline Hoepli",
+          "country": "SUI",
+          "time": "+2.70",
+          "totalTime": "1:43.63",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Lisa Hoerhager",
+          "country": "AUT",
+          "time": "+2.79",
+          "totalTime": "1:43.72",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Amelia Smart",
+          "country": "CAN",
+          "time": "+2.81",
+          "totalTime": "1:43.74",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Marta Rossetti",
+          "country": "ITA",
+          "time": "+2.85",
+          "totalTime": "1:43.78",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Dzenifera Germane",
+          "country": "LAT",
+          "time": "+2.91",
+          "totalTime": "1:43.84",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Katie Hensien",
+          "country": "USA",
+          "time": "+2.96",
+          "totalTime": "1:43.89",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Franziska Gritsch",
+          "country": "AUT",
+          "time": "+3.19",
+          "totalTime": "1:44.12",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Natalie Falch",
+          "country": "AUT",
+          "time": "+3.61",
+          "totalTime": "1:44.54",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "time": "+3.67",
+          "totalTime": "1:44.60",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Alice Pazzaglia",
+          "country": "ITA",
+          "time": "+3.80",
+          "totalTime": "1:44.73",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "131698",
+      "gender": "M",
+      "date": "2026-11-29",
+      "time": "18:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Copper Mountain, CO",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131698",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "2:21.01",
+          "totalTime": "2:21.01",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Stefan Brennsteiner",
+          "country": "AUT",
+          "time": "+0.14",
+          "totalTime": "2:21.15",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Anton Grammel",
+          "country": "GER",
+          "time": "+0.54",
+          "totalTime": "2:21.55",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "time": "+0.71",
+          "totalTime": "2:21.72",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Alban Elezi Cannaferina",
+          "country": "FRA",
+          "time": "+0.75",
+          "totalTime": "2:21.76",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Flavio Vitale",
+          "country": "FRA",
+          "time": "+0.78",
+          "totalTime": "2:21.79",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "time": "+0.95",
+          "totalTime": "2:21.96",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "+0.96",
+          "totalTime": "2:21.97",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Alexander Schmid",
+          "country": "GER",
+          "time": "+1.13",
+          "totalTime": "2:22.14",
+          "points": 29
+        },
+        {
+          "pos": 9,
+          "name": "Zan Kranjec",
+          "country": "SLO",
+          "time": "+1.13",
+          "totalTime": "2:22.14",
+          "points": 29
+        },
+        {
+          "pos": 11,
+          "name": "William Hansson",
+          "country": "SWE",
+          "time": "+1.16",
+          "totalTime": "2:22.17",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Luca Aerni",
+          "country": "SUI",
+          "time": "+1.28",
+          "totalTime": "2:22.29",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Fabian Gratz",
+          "country": "GER",
+          "time": "+1.29",
+          "totalTime": "2:22.30",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Diego Orecchioni",
+          "country": "FRA",
+          "time": "+1.35",
+          "totalTime": "2:22.36",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+1.37",
+          "totalTime": "2:22.38",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "River Radamus",
+          "country": "USA",
+          "time": "+1.48",
+          "totalTime": "2:22.49",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Thomas Tumler",
+          "country": "SUI",
+          "time": "+1.53",
+          "totalTime": "2:22.54",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+1.56",
+          "totalTime": "2:22.57",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Eirik Hystad Solberg",
+          "country": "NOR",
+          "time": "+1.61",
+          "totalTime": "2:22.62",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "time": "+1.81",
+          "totalTime": "2:22.82",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Timon Haugan",
+          "country": "NOR",
+          "time": "+1.82",
+          "totalTime": "2:22.83",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "+1.83",
+          "totalTime": "2:22.84",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Jonas Stockinger",
+          "country": "GER",
+          "time": "+1.90",
+          "totalTime": "2:22.91",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Joan Verdu",
+          "country": "AND",
+          "time": "+1.96",
+          "totalTime": "2:22.97",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Filip Zubcic",
+          "country": "CRO",
+          "time": "+2.22",
+          "totalTime": "2:23.23",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Filippo Della Vite",
+          "country": "ITA",
+          "time": "+2.28",
+          "totalTime": "2:23.29",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Loevan Parand",
+          "country": "FRA",
+          "time": "+2.51",
+          "totalTime": "2:23.52",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Giovanni Franzoni",
+          "country": "ITA",
+          "time": "+3.80",
+          "totalTime": "2:24.81",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "131702",
+      "gender": "M",
+      "date": "2026-12-03",
+      "time": "21:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131702",
+      "results": []
+    },
+    {
+      "id": "131703",
+      "gender": "M",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131703",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "1:42.85",
+          "totalTime": "1:42.85",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "time": "+0.45",
+          "totalTime": "1:43.30",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Stefan Rogentin",
+          "country": "SUI",
+          "time": "+0.46",
+          "totalTime": "1:43.31",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Giovanni Franzoni",
+          "country": "ITA",
+          "time": "+0.77",
+          "totalTime": "1:43.62",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Nils Allegre",
+          "country": "FRA",
+          "time": "+0.79",
+          "totalTime": "1:43.64",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "time": "+0.94",
+          "totalTime": "1:43.79",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Cameron Alexander",
+          "country": "CAN",
+          "time": "+1.11",
+          "totalTime": "1:43.96",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Vincent Kriechmayr",
+          "country": "AUT",
+          "time": "+1.15",
+          "totalTime": "1:44.00",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Blaise Giezendanner",
+          "country": "FRA",
+          "time": "+1.23",
+          "totalTime": "1:44.08",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Ryan Cochran-Siegle",
+          "country": "USA",
+          "time": "+1.25",
+          "totalTime": "1:44.10",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Miha Hrobat",
+          "country": "SLO",
+          "time": "+1.38",
+          "totalTime": "1:44.23",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Alexis Monney",
+          "country": "SUI",
+          "time": "+1.39",
+          "totalTime": "1:44.24",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Franjo Von Allmen",
+          "country": "SUI",
+          "time": "+1.54",
+          "totalTime": "1:44.39",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Jan Zabystran",
+          "country": "CZE",
+          "time": "+1.66",
+          "totalTime": "1:44.51",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Fredrik Moeller",
+          "country": "NOR",
+          "time": "+1.67",
+          "totalTime": "1:44.52",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Lars Roesti",
+          "country": "SUI",
+          "time": "+1.74",
+          "totalTime": "1:44.59",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Lenz Haechler",
+          "country": "SUI",
+          "time": "+1.83",
+          "totalTime": "1:44.68",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Dominik Paris",
+          "country": "ITA",
+          "time": "+1.84",
+          "totalTime": "1:44.69",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Adrian Smiseth Sejersted",
+          "country": "NOR",
+          "time": "+1.87",
+          "totalTime": "1:44.72",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Brodie Seger",
+          "country": "CAN",
+          "time": "+1.90",
+          "totalTime": "1:44.75",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Florian Schieder",
+          "country": "ITA",
+          "time": "+1.96",
+          "totalTime": "1:44.81",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Erik Arvidsson",
+          "country": "USA",
+          "time": "+2.01",
+          "totalTime": "1:44.86",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Luis Vogt",
+          "country": "GER",
+          "time": "+2.02",
+          "totalTime": "1:44.87",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Stefan Babinsky",
+          "country": "AUT",
+          "time": "+2.11",
+          "totalTime": "1:44.96",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Mattia Casse",
+          "country": "ITA",
+          "time": "+2.12",
+          "totalTime": "1:44.97",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Simon Jocher",
+          "country": "GER",
+          "time": "+2.28",
+          "totalTime": "1:45.13",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Alban Elezi Cannaferina",
+          "country": "FRA",
+          "time": "+2.36",
+          "totalTime": "1:45.21",
+          "points": 4
+        },
+        {
+          "pos": 27,
+          "name": "Sandro Manser",
+          "country": "SUI",
+          "time": "+2.36",
+          "totalTime": "1:45.21",
+          "points": 4
+        },
+        {
+          "pos": 29,
+          "name": "James Crawford",
+          "country": "CAN",
+          "time": "+2.49",
+          "totalTime": "1:45.34",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Vincent Wieser",
+          "country": "AUT",
+          "time": "+2.52",
+          "totalTime": "1:45.37",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "131597",
+      "gender": "F",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Tremblant",
+      "country": "CAN",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131597",
+      "results": []
+    },
+    {
+      "id": "131704",
+      "gender": "M",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "time": "1:09.76",
+          "totalTime": "1:09.76",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "+0.17",
+          "totalTime": "1:09.93",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Vincent Kriechmayr",
+          "country": "AUT",
+          "time": "+0.24",
+          "totalTime": "1:10.00",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "time": "+0.60",
+          "totalTime": "1:10.36",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Franjo Von Allmen",
+          "country": "SUI",
+          "time": "+0.78",
+          "totalTime": "1:10.54",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Ryan Cochran-Siegle",
+          "country": "USA",
+          "time": "+0.85",
+          "totalTime": "1:10.61",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Fredrik Moeller",
+          "country": "NOR",
+          "time": "+1.02",
+          "totalTime": "1:10.78",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Cyprien Sarrazin",
+          "country": "FRA",
+          "time": "+1.05",
+          "totalTime": "1:10.81",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Stefan Rogentin",
+          "country": "SUI",
+          "time": "+1.13",
+          "totalTime": "1:10.89",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Guglielmo Bosca",
+          "country": "ITA",
+          "time": "+1.14",
+          "totalTime": "1:10.90",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Adrian Smiseth Sejersted",
+          "country": "NOR",
+          "time": "+1.18",
+          "totalTime": "1:10.94",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Alexis Monney",
+          "country": "SUI",
+          "time": "+1.20",
+          "totalTime": "1:10.96",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Mattia Casse",
+          "country": "ITA",
+          "time": "+1.21",
+          "totalTime": "1:10.97",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Kyle Negomir",
+          "country": "USA",
+          "time": "+1.47",
+          "totalTime": "1:11.23",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Giovanni Franzoni",
+          "country": "ITA",
+          "time": "+1.52",
+          "totalTime": "1:11.28",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Nils Allegre",
+          "country": "FRA",
+          "time": "+1.54",
+          "totalTime": "1:11.30",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Jan Zabystran",
+          "country": "CZE",
+          "time": "+1.87",
+          "totalTime": "1:11.63",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "James Crawford",
+          "country": "CAN",
+          "time": "+1.88",
+          "totalTime": "1:11.64",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Matthieu Bailet",
+          "country": "FRA",
+          "time": "+2.00",
+          "totalTime": "1:11.76",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Lukas Feurstein",
+          "country": "AUT",
+          "time": "+2.09",
+          "totalTime": "1:11.85",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Simon Jocher",
+          "country": "GER",
+          "time": "+2.10",
+          "totalTime": "1:11.86",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Stefan Babinsky",
+          "country": "AUT",
+          "time": "+2.12",
+          "totalTime": "1:11.88",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Dominik Paris",
+          "country": "ITA",
+          "time": "+2.18",
+          "totalTime": "1:11.94",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Daniel Hemetsberger",
+          "country": "AUT",
+          "time": "+2.28",
+          "totalTime": "1:12.04",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Erik Arvidsson",
+          "country": "USA",
+          "time": "+2.33",
+          "totalTime": "1:12.09",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Raphael Lessard",
+          "country": "CAN",
+          "time": "+2.59",
+          "totalTime": "1:12.35",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Jeffrey Read",
+          "country": "CAN",
+          "time": "+2.71",
+          "totalTime": "1:12.47",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Blaise Giezendanner",
+          "country": "FRA",
+          "time": "+2.72",
+          "totalTime": "1:12.48",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Manuel Traninger",
+          "country": "AUT",
+          "time": "+2.82",
+          "totalTime": "1:12.58",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Nils Alphand",
+          "country": "FRA",
+          "time": "+2.98",
+          "totalTime": "1:12.74",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "131598",
+      "gender": "F",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Tremblant",
+      "country": "CAN",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131598",
+      "results": []
+    },
+    {
+      "id": "131705",
+      "gender": "M",
+      "date": "2026-12-06",
+      "time": "18:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131705",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "2:26.55",
+          "totalTime": "2:26.55",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "+0.64",
+          "totalTime": "2:27.19",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "+0.82",
+          "totalTime": "2:27.37",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "time": "+1.20",
+          "totalTime": "2:27.75",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Thibaut Favrot",
+          "country": "FRA",
+          "time": "+1.40",
+          "totalTime": "2:27.95",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Anton Grammel",
+          "country": "GER",
+          "time": "+1.82",
+          "totalTime": "2:28.37",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "time": "+1.84",
+          "totalTime": "2:28.39",
+          "points": 36
+        },
+        {
+          "pos": 7,
+          "name": "Stefan Brennsteiner",
+          "country": "AUT",
+          "time": "+1.84",
+          "totalTime": "2:28.39",
+          "points": 36
+        },
+        {
+          "pos": 9,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "time": "+2.08",
+          "totalTime": "2:28.63",
+          "points": 29
+        },
+        {
+          "pos": 9,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+2.08",
+          "totalTime": "2:28.63",
+          "points": 29
+        },
+        {
+          "pos": 11,
+          "name": "Thomas Tumler",
+          "country": "SUI",
+          "time": "+2.16",
+          "totalTime": "2:28.71",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Fabian Gratz",
+          "country": "GER",
+          "time": "+2.22",
+          "totalTime": "2:28.77",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Leo Anguenot",
+          "country": "FRA",
+          "time": "+2.54",
+          "totalTime": "2:29.09",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "time": "+2.56",
+          "totalTime": "2:29.11",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "River Radamus",
+          "country": "USA",
+          "time": "+2.57",
+          "totalTime": "2:29.12",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Lukas Feurstein",
+          "country": "AUT",
+          "time": "+2.65",
+          "totalTime": "2:29.20",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+2.68",
+          "totalTime": "2:29.23",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Nickco Palamaras",
+          "country": "GER",
+          "time": "+2.71",
+          "totalTime": "2:29.26",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Filip Zubcic",
+          "country": "CRO",
+          "time": "+2.73",
+          "totalTime": "2:29.28",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Luca Aerni",
+          "country": "SUI",
+          "time": "+2.79",
+          "totalTime": "2:29.34",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Alexander Schmid",
+          "country": "GER",
+          "time": "+2.99",
+          "totalTime": "2:29.54",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Jonas Stockinger",
+          "country": "GER",
+          "time": "+3.06",
+          "totalTime": "2:29.61",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "William Hansson",
+          "country": "SWE",
+          "time": "+3.11",
+          "totalTime": "2:29.66",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Zan Kranjec",
+          "country": "SLO",
+          "time": "+3.16",
+          "totalTime": "2:29.71",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Fadri Janutin",
+          "country": "SUI",
+          "time": "+3.48",
+          "totalTime": "2:30.03",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Diego Orecchioni",
+          "country": "FRA",
+          "time": "+3.66",
+          "totalTime": "2:30.21",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Giovanni Franzoni",
+          "country": "ITA",
+          "time": "+3.76",
+          "totalTime": "2:30.31",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "131601",
+      "gender": "F",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131601",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Cornelia Huetter",
+          "country": "AUT",
+          "time": "1:06.82",
+          "totalTime": "1:06.82",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Allison Mollin",
+          "country": "USA",
+          "time": "+0.12",
+          "totalTime": "1:06.94",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "time": "+0.21",
+          "totalTime": "1:07.03",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "time": "+0.34",
+          "totalTime": "1:07.16",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "time": "+0.53",
+          "totalTime": "1:07.35",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "time": "+0.64",
+          "totalTime": "1:07.46",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "time": "+0.81",
+          "totalTime": "1:07.63",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "time": "+0.84",
+          "totalTime": "1:07.66",
+          "points": 32
+        },
+        {
+          "pos": 8,
+          "name": "Isabella Wright",
+          "country": "USA",
+          "time": "+0.84",
+          "totalTime": "1:07.66",
+          "points": 32
+        },
+        {
+          "pos": 10,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "time": "+0.92",
+          "totalTime": "1:07.74",
+          "points": 26
+        },
+        {
+          "pos": 10,
+          "name": "Ariane Raedler",
+          "country": "AUT",
+          "time": "+0.92",
+          "totalTime": "1:07.74",
+          "points": 26
+        },
+        {
+          "pos": 12,
+          "name": "Nina Ortlieb",
+          "country": "AUT",
+          "time": "+1.00",
+          "totalTime": "1:07.82",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "time": "+1.01",
+          "totalTime": "1:07.83",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "time": "+1.02",
+          "totalTime": "1:07.84",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Romane Miradoli",
+          "country": "FRA",
+          "time": "+1.24",
+          "totalTime": "1:08.06",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Elena Curtoni",
+          "country": "ITA",
+          "time": "+1.31",
+          "totalTime": "1:08.13",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+1.32",
+          "totalTime": "1:08.14",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "time": "+1.37",
+          "totalTime": "1:08.19",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Teresa Runggaldier",
+          "country": "ITA",
+          "time": "+1.63",
+          "totalTime": "1:08.45",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "time": "+1.72",
+          "totalTime": "1:08.54",
+          "points": 11
+        },
+        {
+          "pos": 20,
+          "name": "Nicol Delago",
+          "country": "ITA",
+          "time": "+1.72",
+          "totalTime": "1:08.54",
+          "points": 11
+        },
+        {
+          "pos": 22,
+          "name": "Jasmine Flury",
+          "country": "SUI",
+          "time": "+1.77",
+          "totalTime": "1:08.59",
+          "points": 9
+        },
+        {
+          "pos": 22,
+          "name": "Breezy Johnson",
+          "country": "USA",
+          "time": "+1.77",
+          "totalTime": "1:08.59",
+          "points": 9
+        },
+        {
+          "pos": 24,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "time": "+1.86",
+          "totalTime": "1:08.68",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Marte Monsen",
+          "country": "NOR",
+          "time": "+1.87",
+          "totalTime": "1:08.69",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Priska Ming-Nufer",
+          "country": "SUI",
+          "time": "+1.90",
+          "totalTime": "1:08.72",
+          "points": 5
+        },
+        {
+          "pos": 26,
+          "name": "Nadine Fest",
+          "country": "AUT",
+          "time": "+1.90",
+          "totalTime": "1:08.72",
+          "points": 5
+        },
+        {
+          "pos": 28,
+          "name": "Jasmina Suter",
+          "country": "SUI",
+          "time": "+1.93",
+          "totalTime": "1:08.75",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Delia Durrer",
+          "country": "SUI",
+          "time": "+1.95",
+          "totalTime": "1:08.77",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Lisa Grill",
+          "country": "AUT",
+          "time": "+1.98",
+          "totalTime": "1:08.80",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "131706",
+      "gender": "M",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Val d'Isere",
+      "country": "FRA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131706",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "2:06.66",
+          "totalTime": "2:06.66",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "+0.44",
+          "totalTime": "2:07.10",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "River Radamus",
+          "country": "USA",
+          "time": "+0.50",
+          "totalTime": "2:07.16",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Stefan Brennsteiner",
+          "country": "AUT",
+          "time": "+0.68",
+          "totalTime": "2:07.34",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "time": "+0.97",
+          "totalTime": "2:07.63",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "+1.04",
+          "totalTime": "2:07.70",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Leo Anguenot",
+          "country": "FRA",
+          "time": "+1.16",
+          "totalTime": "2:07.82",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Sam Maes",
+          "country": "BEL",
+          "time": "+1.26",
+          "totalTime": "2:07.92",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "time": "+1.30",
+          "totalTime": "2:07.96",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+1.39",
+          "totalTime": "2:08.05",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "time": "+1.48",
+          "totalTime": "2:08.14",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Anton Grammel",
+          "country": "GER",
+          "time": "+1.56",
+          "totalTime": "2:08.22",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "William Hansson",
+          "country": "SWE",
+          "time": "+1.59",
+          "totalTime": "2:08.25",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Fabian Gratz",
+          "country": "GER",
+          "time": "+1.67",
+          "totalTime": "2:08.33",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Flavio Vitale",
+          "country": "FRA",
+          "time": "+1.73",
+          "totalTime": "2:08.39",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Lukas Feurstein",
+          "country": "AUT",
+          "time": "+1.80",
+          "totalTime": "2:08.46",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Loevan Parand",
+          "country": "FRA",
+          "time": "+1.81",
+          "totalTime": "2:08.47",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Alexander Schmid",
+          "country": "GER",
+          "time": "+1.91",
+          "totalTime": "2:08.57",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Jonas Stockinger",
+          "country": "GER",
+          "time": "+2.01",
+          "totalTime": "2:08.67",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Thibaut Favrot",
+          "country": "FRA",
+          "time": "+2.15",
+          "totalTime": "2:08.81",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Filip Zubcic",
+          "country": "CRO",
+          "time": "+2.33",
+          "totalTime": "2:08.99",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Thomas Tumler",
+          "country": "SUI",
+          "time": "+2.37",
+          "totalTime": "2:09.03",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Luca Aerni",
+          "country": "SUI",
+          "time": "+2.45",
+          "totalTime": "2:09.11",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+2.52",
+          "totalTime": "2:09.18",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Freddy Carrick-Smith",
+          "country": "GBR",
+          "time": "+2.60",
+          "totalTime": "2:09.26",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Zan Kranjec",
+          "country": "SLO",
+          "time": "+2.67",
+          "totalTime": "2:09.33",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Simon Talacci",
+          "country": "ITA",
+          "time": "+2.77",
+          "totalTime": "2:09.43",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Ryder Sarchett",
+          "country": "USA",
+          "time": "+3.00",
+          "totalTime": "2:09.66",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Alban Elezi Cannaferina",
+          "country": "FRA",
+          "time": "+3.01",
+          "totalTime": "2:09.67",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "131602",
+      "gender": "F",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131602",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Cornelia Huetter",
+          "country": "AUT",
+          "time": "1:09.32",
+          "totalTime": "1:09.32",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "time": "+0.22",
+          "totalTime": "1:09.54",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "time": "+0.37",
+          "totalTime": "1:09.69",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Ariane Raedler",
+          "country": "AUT",
+          "time": "+0.43",
+          "totalTime": "1:09.75",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "time": "+0.78",
+          "totalTime": "1:10.10",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "time": "+0.83",
+          "totalTime": "1:10.15",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+0.85",
+          "totalTime": "1:10.17",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Isabella Wright",
+          "country": "USA",
+          "time": "+0.95",
+          "totalTime": "1:10.27",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "time": "+0.97",
+          "totalTime": "1:10.29",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "time": "+1.02",
+          "totalTime": "1:10.34",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Nicol Delago",
+          "country": "ITA",
+          "time": "+1.04",
+          "totalTime": "1:10.36",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "time": "+1.12",
+          "totalTime": "1:10.44",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "time": "+1.13",
+          "totalTime": "1:10.45",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Marte Monsen",
+          "country": "NOR",
+          "time": "+1.16",
+          "totalTime": "1:10.48",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Breezy Johnson",
+          "country": "USA",
+          "time": "+1.22",
+          "totalTime": "1:10.54",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "time": "+1.26",
+          "totalTime": "1:10.58",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "time": "+1.29",
+          "totalTime": "1:10.61",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Romane Miradoli",
+          "country": "FRA",
+          "time": "+1.30",
+          "totalTime": "1:10.62",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Nina Ortlieb",
+          "country": "AUT",
+          "time": "+1.35",
+          "totalTime": "1:10.67",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Nadia Delago",
+          "country": "ITA",
+          "time": "+1.36",
+          "totalTime": "1:10.68",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Priska Ming-Nufer",
+          "country": "SUI",
+          "time": "+1.52",
+          "totalTime": "1:10.84",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Carmen Spielberger",
+          "country": "AUT",
+          "time": "+1.56",
+          "totalTime": "1:10.88",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "time": "+1.59",
+          "totalTime": "1:10.91",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "time": "+1.62",
+          "totalTime": "1:10.94",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Jasmina Suter",
+          "country": "SUI",
+          "time": "+1.65",
+          "totalTime": "1:10.97",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Jasmine Flury",
+          "country": "SUI",
+          "time": "+1.66",
+          "totalTime": "1:10.98",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Elena Curtoni",
+          "country": "ITA",
+          "time": "+1.73",
+          "totalTime": "1:11.05",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Anna Schilcher",
+          "country": "AUT",
+          "time": "+1.77",
+          "totalTime": "1:11.09",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Nadine Fest",
+          "country": "AUT",
+          "time": "+1.86",
+          "totalTime": "1:11.18",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Teresa Runggaldier",
+          "country": "ITA",
+          "time": "+1.90",
+          "totalTime": "1:11.22",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "131707",
+      "gender": "M",
+      "date": "2026-12-13",
+      "time": "10:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Val d'Isere",
+      "country": "FRA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131707",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "1:35.95",
+          "totalTime": "1:35.95",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Antoine Azzolin",
+          "country": "FRA",
+          "time": "+0.80",
+          "totalTime": "1:36.75",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Victor Muffat-Jeandet",
+          "country": "FRA",
+          "time": "+0.97",
+          "totalTime": "1:36.92",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "time": "+1.22",
+          "totalTime": "1:37.17",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "time": "+1.29",
+          "totalTime": "1:37.24",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "time": "+1.52",
+          "totalTime": "1:37.47",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+1.56",
+          "totalTime": "1:37.51",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Johannes Strolz",
+          "country": "AUT",
+          "time": "+1.81",
+          "totalTime": "1:37.76",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "time": "+1.82",
+          "totalTime": "1:37.77",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Laurie Taylor",
+          "country": "GBR",
+          "time": "+1.87",
+          "totalTime": "1:37.82",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "time": "+1.88",
+          "totalTime": "1:37.83",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Michael Matt",
+          "country": "AUT",
+          "time": "+1.89",
+          "totalTime": "1:37.84",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Auguste Aulnette",
+          "country": "FRA",
+          "time": "+2.09",
+          "totalTime": "1:38.04",
+          "points": 20
+        },
+        {
+          "pos": 13,
+          "name": "Daniel Yule",
+          "country": "SUI",
+          "time": "+2.09",
+          "totalTime": "1:38.04",
+          "points": 20
+        },
+        {
+          "pos": 15,
+          "name": "Tobias Kastlunger",
+          "country": "ITA",
+          "time": "+2.10",
+          "totalTime": "1:38.05",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Steven Amiez",
+          "country": "FRA",
+          "time": "+2.15",
+          "totalTime": "1:38.10",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+2.22",
+          "totalTime": "1:38.17",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Fabio Gstrein",
+          "country": "AUT",
+          "time": "+2.45",
+          "totalTime": "1:38.40",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Tommaso Saccardi",
+          "country": "ITA",
+          "time": "+2.72",
+          "totalTime": "1:38.67",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Nickco Palamaras",
+          "country": "GER",
+          "time": "+2.78",
+          "totalTime": "1:38.73",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Linus Strasser",
+          "country": "GER",
+          "time": "+2.98",
+          "totalTime": "1:38.93",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Oscar Andreas Sandvik",
+          "country": "NOR",
+          "time": "+2.99",
+          "totalTime": "1:38.94",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Jett Seymour",
+          "country": "USA",
+          "time": "+3.12",
+          "totalTime": "1:39.07",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Jesper Pohjolainen",
+          "country": "FIN",
+          "time": "+3.14",
+          "totalTime": "1:39.09",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "131603",
+      "gender": "F",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Beaver Creek",
+      "country": "USA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131603",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "time": "1:17.32",
+          "totalTime": "1:17.32",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "time": "+0.15",
+          "totalTime": "1:17.47",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Ariane Raedler",
+          "country": "AUT",
+          "time": "+0.19",
+          "totalTime": "1:17.51",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+0.44",
+          "totalTime": "1:17.76",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "time": "+0.59",
+          "totalTime": "1:17.91",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "time": "+0.70",
+          "totalTime": "1:18.02",
+          "points": 40
+        },
+        {
+          "pos": 6,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "time": "+0.70",
+          "totalTime": "1:18.02",
+          "points": 40
+        },
+        {
+          "pos": 8,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "time": "+0.73",
+          "totalTime": "1:18.05",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "time": "+0.84",
+          "totalTime": "1:18.16",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "time": "+0.94",
+          "totalTime": "1:18.26",
+          "points": 26
+        },
+        {
+          "pos": 10,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "time": "+0.94",
+          "totalTime": "1:18.26",
+          "points": 26
+        },
+        {
+          "pos": 12,
+          "name": "Roberta Melesi",
+          "country": "ITA",
+          "time": "+0.96",
+          "totalTime": "1:18.28",
+          "points": 22
+        },
+        {
+          "pos": 12,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "time": "+0.96",
+          "totalTime": "1:18.28",
+          "points": 22
+        },
+        {
+          "pos": 14,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "time": "+0.98",
+          "totalTime": "1:18.30",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "time": "+1.10",
+          "totalTime": "1:18.42",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Nicol Delago",
+          "country": "ITA",
+          "time": "+1.42",
+          "totalTime": "1:18.74",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Keely Cashman",
+          "country": "USA",
+          "time": "+1.58",
+          "totalTime": "1:18.90",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Stephanie Brunner",
+          "country": "AUT",
+          "time": "+1.69",
+          "totalTime": "1:19.01",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Nadine Fest",
+          "country": "AUT",
+          "time": "+1.71",
+          "totalTime": "1:19.03",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Teresa Runggaldier",
+          "country": "ITA",
+          "time": "+1.73",
+          "totalTime": "1:19.05",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Nina Ortlieb",
+          "country": "AUT",
+          "time": "+1.78",
+          "totalTime": "1:19.10",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "time": "+1.82",
+          "totalTime": "1:19.14",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Breezy Johnson",
+          "country": "USA",
+          "time": "+1.84",
+          "totalTime": "1:19.16",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Marte Monsen",
+          "country": "NOR",
+          "time": "+1.87",
+          "totalTime": "1:19.19",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "time": "+1.95",
+          "totalTime": "1:19.27",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Anna Schilcher",
+          "country": "AUT",
+          "time": "+2.03",
+          "totalTime": "1:19.35",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Jasmina Suter",
+          "country": "SUI",
+          "time": "+2.18",
+          "totalTime": "1:19.50",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Sara Allemand",
+          "country": "ITA",
+          "time": "+2.57",
+          "totalTime": "1:19.89",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Laura Gauche",
+          "country": "FRA",
+          "time": "+2.64",
+          "totalTime": "1:19.96",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Priska Ming-Nufer",
+          "country": "SUI",
+          "time": "+3.14",
+          "totalTime": "1:20.46",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "135921",
+      "gender": "M",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Val Gardena-Groeden Südtirol",
+      "country": "ITA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135921",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Dominik Paris",
+          "country": "ITA",
+          "time": "1:26.14",
+          "totalTime": "1:26.14",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "time": "+0.16",
+          "totalTime": "1:26.30",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Mattia Casse",
+          "country": "ITA",
+          "time": "+0.19",
+          "totalTime": "1:26.33",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Vincent Kriechmayr",
+          "country": "AUT",
+          "time": "+0.23",
+          "totalTime": "1:26.37",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Franjo Von Allmen",
+          "country": "SUI",
+          "time": "+0.41",
+          "totalTime": "1:26.55",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Daniel Hemetsberger",
+          "country": "AUT",
+          "time": "+0.46",
+          "totalTime": "1:26.60",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Florian Schieder",
+          "country": "ITA",
+          "time": "+0.52",
+          "totalTime": "1:26.66",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Alexis Monney",
+          "country": "SUI",
+          "time": "+0.53",
+          "totalTime": "1:26.67",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Ryan Cochran-Siegle",
+          "country": "USA",
+          "time": "+0.55",
+          "totalTime": "1:26.69",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Maxence Muzaton",
+          "country": "FRA",
+          "time": "+0.61",
+          "totalTime": "1:26.75",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Sandro Manser",
+          "country": "SUI",
+          "time": "+0.63",
+          "totalTime": "1:26.77",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Fredrik Moeller",
+          "country": "NOR",
+          "time": "+0.64",
+          "totalTime": "1:26.78",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Cameron Alexander",
+          "country": "CAN",
+          "time": "+0.71",
+          "totalTime": "1:26.85",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Nils Alphand",
+          "country": "FRA",
+          "time": "+0.72",
+          "totalTime": "1:26.86",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Stefan Eichberger",
+          "country": "AUT",
+          "time": "+0.73",
+          "totalTime": "1:26.87",
+          "points": 16
+        },
+        {
+          "pos": 15,
+          "name": "Nils Allegre",
+          "country": "FRA",
+          "time": "+0.73",
+          "totalTime": "1:26.87",
+          "points": 16
+        },
+        {
+          "pos": 17,
+          "name": "Marco Abbruzzese",
+          "country": "ITA",
+          "time": "+0.86",
+          "totalTime": "1:27.00",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Benjamin Jacques Alliod",
+          "country": "ITA",
+          "time": "+0.90",
+          "totalTime": "1:27.04",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Miha Hrobat",
+          "country": "SLO",
+          "time": "+0.93",
+          "totalTime": "1:27.07",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Luis Vogt",
+          "country": "GER",
+          "time": "+0.97",
+          "totalTime": "1:27.11",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Simon Jocher",
+          "country": "GER",
+          "time": "+1.03",
+          "totalTime": "1:27.17",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Cyprien Sarrazin",
+          "country": "FRA",
+          "time": "+1.12",
+          "totalTime": "1:27.26",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Vincent Wieser",
+          "country": "AUT",
+          "time": "+1.13",
+          "totalTime": "1:27.27",
+          "points": 8
+        },
+        {
+          "pos": 23,
+          "name": "Lars Roesti",
+          "country": "SUI",
+          "time": "+1.13",
+          "totalTime": "1:27.27",
+          "points": 8
+        },
+        {
+          "pos": 23,
+          "name": "Stefan Rogentin",
+          "country": "SUI",
+          "time": "+1.13",
+          "totalTime": "1:27.27",
+          "points": 8
+        },
+        {
+          "pos": 26,
+          "name": "James Crawford",
+          "country": "CAN",
+          "time": "+1.18",
+          "totalTime": "1:27.32",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Blaise Giezendanner",
+          "country": "FRA",
+          "time": "+1.20",
+          "totalTime": "1:27.34",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Felix Roesle",
+          "country": "GER",
+          "time": "+1.23",
+          "totalTime": "1:27.37",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "time": "+1.32",
+          "totalTime": "1:27.46",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Juhan Luik",
+          "country": "EST",
+          "time": "+1.37",
+          "totalTime": "1:27.51",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "131604",
+      "gender": "F",
+      "date": "2026-12-18",
+      "time": "10:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "St. Moritz",
+      "country": "SUI",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131604",
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "time": "1:15.52",
+          "totalTime": "1:15.52",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Cornelia Huetter",
+          "country": "AUT",
+          "time": "+0.35",
+          "totalTime": "1:15.87",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "time": "+0.64",
+          "totalTime": "1:16.16",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "time": "+0.74",
+          "totalTime": "1:16.26",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "time": "+0.99",
+          "totalTime": "1:16.51",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "time": "+1.29",
+          "totalTime": "1:16.81",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "time": "+1.32",
+          "totalTime": "1:16.84",
+          "points": 36
+        },
+        {
+          "pos": 7,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "time": "+1.32",
+          "totalTime": "1:16.84",
+          "points": 36
+        },
+        {
+          "pos": 9,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "time": "+1.34",
+          "totalTime": "1:16.86",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Roberta Melesi",
+          "country": "ITA",
+          "time": "+1.52",
+          "totalTime": "1:17.04",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Elena Curtoni",
+          "country": "ITA",
+          "time": "+1.53",
+          "totalTime": "1:17.05",
+          "points": 24
+        },
+        {
+          "pos": 11,
+          "name": "Breezy Johnson",
+          "country": "USA",
+          "time": "+1.53",
+          "totalTime": "1:17.05",
+          "points": 24
+        },
+        {
+          "pos": 13,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "time": "+1.66",
+          "totalTime": "1:17.18",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "time": "+1.72",
+          "totalTime": "1:17.24",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Keely Cashman",
+          "country": "USA",
+          "time": "+2.00",
+          "totalTime": "1:17.52",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Stephanie Brunner",
+          "country": "AUT",
+          "time": "+2.25",
+          "totalTime": "1:17.77",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "time": "+2.45",
+          "totalTime": "1:17.97",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Nadine Fest",
+          "country": "AUT",
+          "time": "+2.56",
+          "totalTime": "1:18.08",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Magdalena Egger",
+          "country": "AUT",
+          "time": "+2.83",
+          "totalTime": "1:18.35",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Jasmina Suter",
+          "country": "SUI",
+          "time": "+2.95",
+          "totalTime": "1:18.47",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "time": "+3.03",
+          "totalTime": "1:18.55",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "time": "+3.24",
+          "totalTime": "1:18.76",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "HURT A J",
+          "country": "USA",
+          "time": "+3.28",
+          "totalTime": "1:18.80",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "time": "+4.60",
+          "totalTime": "1:20.12",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "id": "131711",
+      "gender": "M",
+      "date": "2026-12-18",
+      "time": "13:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Val Gardena-Groeden Südtirol",
+      "country": "ITA",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131711",
+      "results": []
+    },
+    {
+      "id": "131605",
+      "gender": "F",
+      "date": "2026-12-19",
+      "time": "10:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "St. Moritz",
+      "country": "SUI",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131605",
+      "results": []
+    },
+    {
+      "id": "131712",
+      "gender": "M",
+      "date": "2026-12-19",
+      "time": "13:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Val Gardena-Groeden Südtirol",
+      "country": "ITA",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131712",
+      "results": []
+    },
+    {
+      "id": "131606",
+      "gender": "F",
+      "date": "2026-12-20",
+      "time": "09:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "St. Moritz",
+      "country": "SUI",
+      "status": "cancelled",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131606",
+      "results": []
+    },
+    {
+      "id": "131713",
+      "gender": "M",
+      "date": "2026-12-20",
+      "time": "10:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Alta Badia",
+      "country": "ITA",
+      "status": "completed",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131713",
+      "results": []
+    },
+    {
+      "id": "131714",
+      "gender": "M",
+      "date": "2026-12-21",
+      "time": "17:45",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Alta Badia",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131714",
+      "results": []
+    },
+    {
+      "id": "131607",
+      "gender": "F",
+      "date": "2026-12-22",
+      "time": "17:45",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Courchevel",
+      "country": "FRA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131607",
+      "results": []
+    },
+    {
+      "id": "131715",
+      "gender": "M",
+      "date": "2026-12-23",
+      "time": "17:45",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Madonna di Campiglio",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131715",
+      "results": []
+    },
+    {
+      "id": "131608",
+      "gender": "F",
+      "date": "2026-12-28",
+      "time": "10:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Dachstein West / Gosau",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131608",
+      "results": []
+    },
+    {
+      "id": "131838",
+      "gender": "M",
+      "date": "2026-12-28",
+      "time": "11:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Bormio",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131838",
+      "results": []
+    },
+    {
+      "id": "131609",
+      "gender": "F",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Dachstein West / Gosau",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131609",
+      "results": []
+    },
+    {
+      "id": "131839",
+      "gender": "M",
+      "date": "2026-12-29",
+      "time": "11:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Bormio",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131839",
+      "results": []
+    },
+    {
+      "id": "131716",
+      "gender": "M",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Kranjska Gora",
+      "country": "SLO",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131716",
+      "results": []
+    },
+    {
+      "id": "131717",
+      "gender": "M",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Kranjska Gora",
+      "country": "SLO",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131717",
+      "results": []
+    },
+    {
+      "id": "131654",
+      "gender": "F",
+      "date": "2027-01-04",
+      "time": "17:45",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Flachau",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131654",
+      "results": []
+    },
+    {
+      "id": "131655",
+      "gender": "F",
+      "date": "2027-01-05",
+      "time": "18:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Flachau",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131655",
+      "results": []
+    },
+    {
+      "id": "131718",
+      "gender": "M",
+      "date": "2027-01-09",
+      "time": "10:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Adelboden",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131718",
+      "results": []
+    },
+    {
+      "id": "131658",
+      "gender": "F",
+      "date": "2027-01-09",
+      "time": "11:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Val di Fassa",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131658",
+      "results": []
+    },
+    {
+      "id": "131719",
+      "gender": "M",
+      "date": "2027-01-10",
+      "time": "10:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Adelboden",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131719",
+      "results": []
+    },
+    {
+      "id": "131659",
+      "gender": "F",
+      "date": "2027-01-10",
+      "time": "11:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Val di Fassa",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131659",
+      "results": []
+    },
+    {
+      "id": "131664",
+      "gender": "F",
+      "date": "2027-01-15",
+      "time": "11:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Cortina d'Ampezzo",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131664",
+      "results": []
+    },
+    {
+      "id": "131723",
+      "gender": "M",
+      "date": "2027-01-15",
+      "time": "12:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Wengen",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131723",
+      "results": []
+    },
+    {
+      "id": "131665",
+      "gender": "F",
+      "date": "2027-01-16",
+      "time": "11:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Cortina d'Ampezzo",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131665",
+      "results": []
+    },
+    {
+      "id": "131724",
+      "gender": "M",
+      "date": "2027-01-16",
+      "time": "12:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Wengen",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131724",
+      "results": []
+    },
+    {
+      "id": "131725",
+      "gender": "M",
+      "date": "2027-01-17",
+      "time": "10:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Wengen",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131725",
+      "results": []
+    },
+    {
+      "id": "131666",
+      "gender": "F",
+      "date": "2027-01-17",
+      "time": "11:15",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Cortina d'Ampezzo",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131666",
+      "results": []
+    },
+    {
+      "id": "131667",
+      "gender": "F",
+      "date": "2027-01-19",
+      "time": "10:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Kronplatz",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131667",
+      "results": []
+    },
+    {
+      "id": "135937",
+      "gender": "F",
+      "date": "2027-01-20",
+      "time": "10:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Kronplatz",
+      "country": "ITA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135937",
+      "results": []
+    },
+    {
+      "id": "131729",
+      "gender": "M",
+      "date": "2027-01-22",
+      "time": "11:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Kitzbuehel",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131729",
+      "results": []
+    },
+    {
+      "id": "131668",
+      "gender": "F",
+      "date": "2027-01-23",
+      "time": "10:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Jasna",
+      "country": "SVK",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131668",
+      "results": []
+    },
+    {
+      "id": "131730",
+      "gender": "M",
+      "date": "2027-01-23",
+      "time": "11:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Kitzbuehel",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131730",
+      "results": []
+    },
+    {
+      "id": "131866",
+      "gender": "F",
+      "date": "2027-01-24",
+      "time": "09:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Jasna",
+      "country": "SVK",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131866",
+      "results": []
+    },
+    {
+      "id": "131731",
+      "gender": "M",
+      "date": "2027-01-24",
+      "time": "10:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Kitzbuehel",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131731",
+      "results": []
+    },
+    {
+      "id": "131732",
+      "gender": "M",
+      "date": "2027-01-26",
+      "time": "17:45",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Schladming",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131732",
+      "results": []
+    },
+    {
+      "id": "131733",
+      "gender": "M",
+      "date": "2027-01-27",
+      "time": "17:45",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Schladming",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131733",
+      "results": []
+    },
+    {
+      "id": "131670",
+      "gender": "F",
+      "date": "2027-01-29",
+      "time": "10:00",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Kranjska Gora",
+      "country": "SLO",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131670",
+      "results": []
+    },
+    {
+      "id": "131734",
+      "gender": "M",
+      "date": "2027-01-30",
+      "time": "09:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Chamonix",
+      "country": "FRA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131734",
+      "results": []
+    },
+    {
+      "id": "131671",
+      "gender": "F",
+      "date": "2027-01-30",
+      "time": "10:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Kranjska Gora",
+      "country": "SLO",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131671",
+      "results": []
+    },
+    {
+      "id": "131737",
+      "gender": "M",
+      "date": "2027-02-20",
+      "time": "10:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Garmisch-Partenkirchen",
+      "country": "GER",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131737",
+      "results": []
+    },
+    {
+      "id": "131672",
+      "gender": "F",
+      "date": "2027-02-20",
+      "time": "12:00",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Lenzerheide",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131672",
+      "results": []
+    },
+    {
+      "id": "131738",
+      "gender": "M",
+      "date": "2027-02-21",
+      "time": "10:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Garmisch-Partenkirchen",
+      "country": "GER",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131738",
+      "results": []
+    },
+    {
+      "id": "131673",
+      "gender": "F",
+      "date": "2027-02-21",
+      "time": "12:00",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Lenzerheide",
+      "country": "SUI",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131673",
+      "results": []
+    },
+    {
+      "id": "131676",
+      "gender": "F",
+      "date": "2027-02-27",
+      "time": "10:15",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Garmisch-Partenkirchen",
+      "country": "GER",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131676",
+      "results": []
+    },
+    {
+      "id": "131741",
+      "gender": "M",
+      "date": "2027-02-27",
+      "time": "11:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Saalbach",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131741",
+      "results": []
+    },
+    {
+      "id": "131677",
+      "gender": "F",
+      "date": "2027-02-28",
+      "time": "10:15",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Garmisch-Partenkirchen",
+      "country": "GER",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131677",
+      "results": []
+    },
+    {
+      "id": "131742",
+      "gender": "M",
+      "date": "2027-02-28",
+      "time": "11:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Saalbach",
+      "country": "AUT",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131742",
+      "results": []
+    },
+    {
+      "id": "131678",
+      "gender": "F",
+      "date": "2027-03-06",
+      "time": "09:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Soldeu",
+      "country": "AND",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131678",
+      "results": []
+    },
+    {
+      "id": "131746",
+      "gender": "M",
+      "date": "2027-03-06",
+      "time": "11:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Kvitfjell",
+      "country": "NOR",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131746",
+      "results": []
+    },
+    {
+      "id": "131679",
+      "gender": "F",
+      "date": "2027-03-07",
+      "time": "09:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Soldeu",
+      "country": "AND",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131679",
+      "results": []
+    },
+    {
+      "id": "131747",
+      "gender": "M",
+      "date": "2027-03-07",
+      "time": "11:00",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Kvitfjell",
+      "country": "NOR",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131747",
+      "results": []
+    },
+    {
+      "id": "131683",
+      "gender": "F",
+      "date": "2027-03-12",
+      "time": "11:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Kvitfjell",
+      "country": "NOR",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131683",
+      "results": []
+    },
+    {
+      "id": "131748",
+      "gender": "M",
+      "date": "2027-03-13",
+      "time": "09:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Are",
+      "country": "SWE",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131748",
+      "results": []
+    },
+    {
+      "id": "131684",
+      "gender": "F",
+      "date": "2027-03-13",
+      "time": "11:00",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Kvitfjell",
+      "country": "NOR",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131684",
+      "results": []
+    },
+    {
+      "id": "131749",
+      "gender": "M",
+      "date": "2027-03-14",
+      "time": "09:30",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Are",
+      "country": "SWE",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131749",
+      "results": []
+    },
+    {
+      "id": "131690",
+      "gender": "M",
+      "date": "2027-03-20",
+      "time": "18:00",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131690",
+      "results": []
+    },
+    {
+      "id": "131689",
+      "gender": "F",
+      "date": "2027-03-20",
+      "time": "19:30",
+      "discipline": "Discesa Libera",
+      "disciplineCode": "DH",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131689",
+      "results": []
+    },
+    {
+      "id": "131691",
+      "gender": "F",
+      "date": "2027-03-21",
+      "time": "18:00",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131691",
+      "results": []
+    },
+    {
+      "id": "131692",
+      "gender": "M",
+      "date": "2027-03-21",
+      "time": "19:30",
+      "discipline": "Super-G",
+      "disciplineCode": "SG",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131692",
+      "results": []
+    },
+    {
+      "id": "131693",
+      "gender": "F",
+      "date": "2027-03-23",
+      "time": "16:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131693",
+      "results": []
+    },
+    {
+      "id": "131694",
+      "gender": "M",
+      "date": "2027-03-24",
+      "time": "16:30",
+      "discipline": "Slalom Gigante",
+      "disciplineCode": "GS",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131694",
+      "results": []
+    },
+    {
+      "id": "131695",
+      "gender": "F",
+      "date": "2027-03-25",
+      "time": "16:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131695",
+      "results": []
+    },
+    {
+      "id": "131696",
+      "gender": "M",
+      "date": "2027-03-25",
+      "time": "17:00",
+      "discipline": "Slalom Speciale",
+      "disciplineCode": "SL",
+      "location": "Sun Valley",
+      "country": "USA",
+      "status": "upcoming",
+      "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131696",
+      "results": []
+    }
+  ],
+  "standings": {
+    "M": {
+      "Generale": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "points": 580
+        },
+        {
+          "pos": 2,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "points": 492
+        },
+        {
+          "pos": 3,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "points": 300
+        },
+        {
+          "pos": 4,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "points": 291
+        },
+        {
+          "pos": 5,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "points": 233
+        },
+        {
+          "pos": 6,
+          "name": "Stefan Brennsteiner",
+          "country": "AUT",
+          "points": 190
+        },
+        {
+          "pos": 7,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "points": 151
+        },
+        {
+          "pos": 8,
+          "name": "Vincent Kriechmayr",
+          "country": "AUT",
+          "points": 142
+        },
+        {
+          "pos": 9,
+          "name": "River Radamus",
+          "country": "USA",
+          "points": 141
+        },
+        {
+          "pos": 10,
+          "name": "Anton Grammel",
+          "country": "GER",
+          "points": 138
+        },
+        {
+          "pos": 11,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "points": 134
+        },
+        {
+          "pos": 12,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "points": 128
+        },
+        {
+          "pos": 13,
+          "name": "Eirik Hystad Solberg",
+          "country": "NOR",
+          "points": 124
+        },
+        {
+          "pos": 14,
+          "name": "Timon Haugan",
+          "country": "NOR",
+          "points": 123
+        },
+        {
+          "pos": 15,
+          "name": "Dominik Paris",
+          "country": "ITA",
+          "points": 121
+        },
+        {
+          "pos": 16,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "points": 119
+        },
+        {
+          "pos": 17,
+          "name": "Franjo Von Allmen",
+          "country": "SUI",
+          "points": 110
+        },
+        {
+          "pos": 18,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "points": 106
+        },
+        {
+          "pos": 19,
+          "name": "Clement Noel",
+          "country": "FRA",
+          "points": 104
+        },
+        {
+          "pos": 20,
+          "name": "Fabian Gratz",
+          "country": "GER",
+          "points": 100
+        },
+        {
+          "pos": 21,
+          "name": "Stefan Rogentin",
+          "country": "SUI",
+          "points": 97
+        },
+        {
+          "pos": 21,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "points": 97
+        },
+        {
+          "pos": 23,
+          "name": "Ryan Cochran-Siegle",
+          "country": "USA",
+          "points": 95
+        },
+        {
+          "pos": 24,
+          "name": "Antoine Azzolin",
+          "country": "FRA",
+          "points": 94
+        },
+        {
+          "pos": 25,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "points": 90
+        },
+        {
+          "pos": 26,
+          "name": "Mattia Casse",
+          "country": "ITA",
+          "points": 86
+        },
+        {
+          "pos": 27,
+          "name": "Leo Anguenot",
+          "country": "FRA",
+          "points": 85
+        },
+        {
+          "pos": 28,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "points": 82
+        },
+        {
+          "pos": 29,
+          "name": "Thibaut Favrot",
+          "country": "FRA",
+          "points": 76
+        },
+        {
+          "pos": 29,
+          "name": "Nils Allegre",
+          "country": "FRA",
+          "points": 76
+        }
+      ],
+      "Discesa": [
+        {
+          "pos": 1,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "points": 180
+        },
+        {
+          "pos": 2,
+          "name": "Dominik Paris",
+          "country": "ITA",
+          "points": 113
+        },
+        {
+          "pos": 3,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "points": 82
+        },
+        {
+          "pos": 3,
+          "name": "Vincent Kriechmayr",
+          "country": "AUT",
+          "points": 82
+        },
+        {
+          "pos": 5,
+          "name": "Stefan Rogentin",
+          "country": "SUI",
+          "points": 68
+        },
+        {
+          "pos": 6,
+          "name": "Mattia Casse",
+          "country": "ITA",
+          "points": 66
+        },
+        {
+          "pos": 7,
+          "name": "Franjo Von Allmen",
+          "country": "SUI",
+          "points": 65
+        },
+        {
+          "pos": 8,
+          "name": "Nils Allegre",
+          "country": "FRA",
+          "points": 61
+        },
+        {
+          "pos": 9,
+          "name": "Cameron Alexander",
+          "country": "CAN",
+          "points": 56
+        },
+        {
+          "pos": 10,
+          "name": "Ryan Cochran-Siegle",
+          "country": "USA",
+          "points": 55
+        },
+        {
+          "pos": 11,
+          "name": "Alexis Monney",
+          "country": "SUI",
+          "points": 54
+        },
+        {
+          "pos": 12,
+          "name": "Giovanni Franzoni",
+          "country": "ITA",
+          "points": 50
+        },
+        {
+          "pos": 13,
+          "name": "Florian Schieder",
+          "country": "ITA",
+          "points": 46
+        },
+        {
+          "pos": 14,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "points": 40
+        },
+        {
+          "pos": 14,
+          "name": "Daniel Hemetsberger",
+          "country": "AUT",
+          "points": 40
+        },
+        {
+          "pos": 16,
+          "name": "Fredrik Moeller",
+          "country": "NOR",
+          "points": 38
+        },
+        {
+          "pos": 17,
+          "name": "Miha Hrobat",
+          "country": "SLO",
+          "points": 36
+        },
+        {
+          "pos": 18,
+          "name": "Blaise Giezendanner",
+          "country": "FRA",
+          "points": 33
+        },
+        {
+          "pos": 19,
+          "name": "Sandro Manser",
+          "country": "SUI",
+          "points": 28
+        },
+        {
+          "pos": 20,
+          "name": "Maxence Muzaton",
+          "country": "FRA",
+          "points": 26
+        },
+        {
+          "pos": 21,
+          "name": "Lars Roesti",
+          "country": "SUI",
+          "points": 23
+        },
+        {
+          "pos": 22,
+          "name": "Luis Vogt",
+          "country": "GER",
+          "points": 19
+        },
+        {
+          "pos": 23,
+          "name": "Jan Zabystran",
+          "country": "CZE",
+          "points": 18
+        },
+        {
+          "pos": 23,
+          "name": "Nils Alphand",
+          "country": "FRA",
+          "points": 18
+        },
+        {
+          "pos": 25,
+          "name": "Stefan Eichberger",
+          "country": "AUT",
+          "points": 16
+        },
+        {
+          "pos": 26,
+          "name": "Simon Jocher",
+          "country": "GER",
+          "points": 15
+        },
+        {
+          "pos": 27,
+          "name": "Lenz Haechler",
+          "country": "SUI",
+          "points": 14
+        },
+        {
+          "pos": 27,
+          "name": "Marco Abbruzzese",
+          "country": "ITA",
+          "points": 14
+        },
+        {
+          "pos": 29,
+          "name": "Benjamin Jacques Alliod",
+          "country": "ITA",
+          "points": 13
+        },
+        {
+          "pos": 30,
+          "name": "Adrian Smiseth Sejersted",
+          "country": "NOR",
+          "points": 12
+        }
+      ],
+      "Super-G": [
+        {
+          "pos": 1,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Vincent Kriechmayr",
+          "country": "AUT",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Franjo Von Allmen",
+          "country": "SUI",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Ryan Cochran-Siegle",
+          "country": "USA",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Fredrik Moeller",
+          "country": "NOR",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Cyprien Sarrazin",
+          "country": "FRA",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Stefan Rogentin",
+          "country": "SUI",
+          "points": 29
+        },
+        {
+          "pos": 10,
+          "name": "Guglielmo Bosca",
+          "country": "ITA",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Adrian Smiseth Sejersted",
+          "country": "NOR",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Alexis Monney",
+          "country": "SUI",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Mattia Casse",
+          "country": "ITA",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Kyle Negomir",
+          "country": "USA",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Giovanni Franzoni",
+          "country": "ITA",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Nils Allegre",
+          "country": "FRA",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Jan Zabystran",
+          "country": "CZE",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "James Crawford",
+          "country": "CAN",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Matthieu Bailet",
+          "country": "FRA",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Lukas Feurstein",
+          "country": "AUT",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Simon Jocher",
+          "country": "GER",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Stefan Babinsky",
+          "country": "AUT",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Dominik Paris",
+          "country": "ITA",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Daniel Hemetsberger",
+          "country": "AUT",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Erik Arvidsson",
+          "country": "USA",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Raphael Lessard",
+          "country": "CAN",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Jeffrey Read",
+          "country": "CAN",
+          "points": 4
+        },
+        {
+          "pos": 28,
+          "name": "Blaise Giezendanner",
+          "country": "FRA",
+          "points": 3
+        },
+        {
+          "pos": 29,
+          "name": "Manuel Traninger",
+          "country": "AUT",
+          "points": 2
+        },
+        {
+          "pos": 30,
+          "name": "Nils Alphand",
+          "country": "FRA",
+          "points": 1
+        }
+      ],
+      "Gigante": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "points": 380
+        },
+        {
+          "pos": 2,
+          "name": "Marco Odermatt",
+          "country": "SUI",
+          "points": 232
+        },
+        {
+          "pos": 3,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "points": 229
+        },
+        {
+          "pos": 4,
+          "name": "Stefan Brennsteiner",
+          "country": "AUT",
+          "points": 190
+        },
+        {
+          "pos": 5,
+          "name": "Raphael Haaser",
+          "country": "AUT",
+          "points": 151
+        },
+        {
+          "pos": 6,
+          "name": "River Radamus",
+          "country": "USA",
+          "points": 141
+        },
+        {
+          "pos": 7,
+          "name": "Anton Grammel",
+          "country": "GER",
+          "points": 138
+        },
+        {
+          "pos": 8,
+          "name": "Marco Schwarz",
+          "country": "AUT",
+          "points": 101
+        },
+        {
+          "pos": 9,
+          "name": "Fabian Gratz",
+          "country": "GER",
+          "points": 100
+        },
+        {
+          "pos": 10,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "points": 92
+        },
+        {
+          "pos": 11,
+          "name": "Leo Anguenot",
+          "country": "FRA",
+          "points": 85
+        },
+        {
+          "pos": 12,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "points": 82
+        },
+        {
+          "pos": 13,
+          "name": "Thibaut Favrot",
+          "country": "FRA",
+          "points": 76
+        },
+        {
+          "pos": 14,
+          "name": "Alexander Schmid",
+          "country": "GER",
+          "points": 62
+        },
+        {
+          "pos": 15,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "points": 58
+        },
+        {
+          "pos": 16,
+          "name": "Flavio Vitale",
+          "country": "FRA",
+          "points": 56
+        },
+        {
+          "pos": 17,
+          "name": "Thomas Tumler",
+          "country": "SUI",
+          "points": 55
+        },
+        {
+          "pos": 18,
+          "name": "Alban Elezi Cannaferina",
+          "country": "FRA",
+          "points": 54
+        },
+        {
+          "pos": 18,
+          "name": "Zan Kranjec",
+          "country": "SLO",
+          "points": 54
+        },
+        {
+          "pos": 20,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "points": 53
+        },
+        {
+          "pos": 21,
+          "name": "William Hansson",
+          "country": "SWE",
+          "points": 52
+        },
+        {
+          "pos": 22,
+          "name": "Eirik Hystad Solberg",
+          "country": "NOR",
+          "points": 44
+        },
+        {
+          "pos": 23,
+          "name": "Sam Maes",
+          "country": "BEL",
+          "points": 43
+        },
+        {
+          "pos": 24,
+          "name": "Luca Aerni",
+          "country": "SUI",
+          "points": 41
+        },
+        {
+          "pos": 25,
+          "name": "Filip Zubcic",
+          "country": "CRO",
+          "points": 40
+        },
+        {
+          "pos": 26,
+          "name": "Lukas Feurstein",
+          "country": "AUT",
+          "points": 30
+        },
+        {
+          "pos": 27,
+          "name": "Jonas Stockinger",
+          "country": "GER",
+          "points": 29
+        },
+        {
+          "pos": 28,
+          "name": "Freddy Carrick-Smith",
+          "country": "GBR",
+          "points": 28
+        },
+        {
+          "pos": 29,
+          "name": "Patrick Feurstein",
+          "country": "AUT",
+          "points": 26
+        },
+        {
+          "pos": 30,
+          "name": "Diego Orecchioni",
+          "country": "FRA",
+          "points": 23
+        }
+      ],
+      "Slalom": [
+        {
+          "pos": 1,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "points": 200
+        },
+        {
+          "pos": 2,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "points": 119
+        },
+        {
+          "pos": 3,
+          "name": "Timon Haugan",
+          "country": "NOR",
+          "points": 113
+        },
+        {
+          "pos": 4,
+          "name": "Clement Noel",
+          "country": "FRA",
+          "points": 104
+        },
+        {
+          "pos": 5,
+          "name": "Antoine Azzolin",
+          "country": "FRA",
+          "points": 94
+        },
+        {
+          "pos": 6,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "points": 90
+        },
+        {
+          "pos": 7,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "points": 82
+        },
+        {
+          "pos": 7,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "points": 82
+        },
+        {
+          "pos": 9,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "points": 81
+        },
+        {
+          "pos": 10,
+          "name": "Eirik Hystad Solberg",
+          "country": "NOR",
+          "points": 80
+        },
+        {
+          "pos": 11,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "points": 71
+        },
+        {
+          "pos": 12,
+          "name": "Samuel Kolega",
+          "country": "CRO",
+          "points": 69
+        },
+        {
+          "pos": 13,
+          "name": "Michael Matt",
+          "country": "AUT",
+          "points": 67
+        },
+        {
+          "pos": 14,
+          "name": "Paco Rassat",
+          "country": "FRA",
+          "points": 62
+        },
+        {
+          "pos": 15,
+          "name": "Victor Muffat-Jeandet",
+          "country": "FRA",
+          "points": 60
+        },
+        {
+          "pos": 16,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "points": 59
+        },
+        {
+          "pos": 17,
+          "name": "Laurie Taylor",
+          "country": "GBR",
+          "points": 58
+        },
+        {
+          "pos": 18,
+          "name": "Daniel Yule",
+          "country": "SUI",
+          "points": 50
+        },
+        {
+          "pos": 19,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "points": 48
+        },
+        {
+          "pos": 20,
+          "name": "Auguste Aulnette",
+          "country": "FRA",
+          "points": 47
+        },
+        {
+          "pos": 21,
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "points": 46
+        },
+        {
+          "pos": 22,
+          "name": "Linus Strasser",
+          "country": "GER",
+          "points": 43
+        },
+        {
+          "pos": 23,
+          "name": "Johannes Strolz",
+          "country": "AUT",
+          "points": 41
+        },
+        {
+          "pos": 23,
+          "name": "Steven Amiez",
+          "country": "FRA",
+          "points": 41
+        },
+        {
+          "pos": 25,
+          "name": "Jett Seymour",
+          "country": "USA",
+          "points": 37
+        },
+        {
+          "pos": 26,
+          "name": "Oscar Andreas Sandvik",
+          "country": "NOR",
+          "points": 33
+        },
+        {
+          "pos": 27,
+          "name": "Albert Popov",
+          "country": "BUL",
+          "points": 26
+        },
+        {
+          "pos": 28,
+          "name": "Fabio Gstrein",
+          "country": "AUT",
+          "points": 25
+        },
+        {
+          "pos": 29,
+          "name": "Tobias Kastlunger",
+          "country": "ITA",
+          "points": 23
+        },
+        {
+          "pos": 30,
+          "name": "Hans Grahl-Madsen",
+          "country": "NOR",
+          "points": 18
+        }
+      ]
+    },
+    "F": {
+      "Generale": [
+        {
+          "pos": 1,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "points": 366
+        },
+        {
+          "pos": 2,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "points": 290
+        },
+        {
+          "pos": 3,
+          "name": "Cornelia Huetter",
+          "country": "AUT",
+          "points": 280
+        },
+        {
+          "pos": 4,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "points": 279
+        },
+        {
+          "pos": 5,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "points": 254
+        },
+        {
+          "pos": 6,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "points": 231
+        },
+        {
+          "pos": 6,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "points": 231
+        },
+        {
+          "pos": 8,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "points": 219
+        },
+        {
+          "pos": 9,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "points": 204
+        },
+        {
+          "pos": 10,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "points": 185
+        },
+        {
+          "pos": 11,
+          "name": "HURT A J",
+          "country": "USA",
+          "points": 181
+        },
+        {
+          "pos": 12,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "points": 174
+        },
+        {
+          "pos": 13,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "points": 159
+        },
+        {
+          "pos": 14,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "points": 157
+        },
+        {
+          "pos": 15,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "points": 140
+        },
+        {
+          "pos": 16,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "points": 139
+        },
+        {
+          "pos": 17,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "points": 137
+        },
+        {
+          "pos": 18,
+          "name": "Ariane Raedler",
+          "country": "AUT",
+          "points": 136
+        },
+        {
+          "pos": 19,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "points": 122
+        },
+        {
+          "pos": 20,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "points": 113
+        },
+        {
+          "pos": 21,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "points": 110
+        },
+        {
+          "pos": 22,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "points": 106
+        },
+        {
+          "pos": 22,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "points": 106
+        },
+        {
+          "pos": 24,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "points": 97
+        },
+        {
+          "pos": 25,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "points": 86
+        },
+        {
+          "pos": 26,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "points": 85
+        },
+        {
+          "pos": 27,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "points": 83
+        },
+        {
+          "pos": 28,
+          "name": "Allison Mollin",
+          "country": "USA",
+          "points": 80
+        },
+        {
+          "pos": 29,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "points": 71
+        },
+        {
+          "pos": 30,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "points": 69
+        }
+      ],
+      "Discesa": [
+        {
+          "pos": 1,
+          "name": "Cornelia Huetter",
+          "country": "AUT",
+          "points": 200
+        },
+        {
+          "pos": 2,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "points": 140
+        },
+        {
+          "pos": 3,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "points": 110
+        },
+        {
+          "pos": 4,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "points": 85
+        },
+        {
+          "pos": 5,
+          "name": "Allison Mollin",
+          "country": "USA",
+          "points": 80
+        },
+        {
+          "pos": 6,
+          "name": "Ariane Raedler",
+          "country": "AUT",
+          "points": 76
+        },
+        {
+          "pos": 7,
+          "name": "Isabella Wright",
+          "country": "USA",
+          "points": 64
+        },
+        {
+          "pos": 8,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "points": 62
+        },
+        {
+          "pos": 9,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "points": 60
+        },
+        {
+          "pos": 10,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "points": 59
+        },
+        {
+          "pos": 11,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "points": 55
+        },
+        {
+          "pos": 12,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "points": 54
+        },
+        {
+          "pos": 13,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "points": 50
+        },
+        {
+          "pos": 14,
+          "name": "Nicol Delago",
+          "country": "ITA",
+          "points": 35
+        },
+        {
+          "pos": 15,
+          "name": "Nina Ortlieb",
+          "country": "AUT",
+          "points": 34
+        },
+        {
+          "pos": 16,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "points": 33
+        },
+        {
+          "pos": 17,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "points": 31
+        },
+        {
+          "pos": 18,
+          "name": "Romane Miradoli",
+          "country": "FRA",
+          "points": 29
+        },
+        {
+          "pos": 19,
+          "name": "Breezy Johnson",
+          "country": "USA",
+          "points": 25
+        },
+        {
+          "pos": 20,
+          "name": "Marte Monsen",
+          "country": "NOR",
+          "points": 24
+        },
+        {
+          "pos": 21,
+          "name": "Elena Curtoni",
+          "country": "ITA",
+          "points": 19
+        },
+        {
+          "pos": 22,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "points": 15
+        },
+        {
+          "pos": 22,
+          "name": "Priska Ming-Nufer",
+          "country": "SUI",
+          "points": 15
+        },
+        {
+          "pos": 24,
+          "name": "Jasmine Flury",
+          "country": "SUI",
+          "points": 14
+        },
+        {
+          "pos": 25,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "points": 13
+        },
+        {
+          "pos": 25,
+          "name": "Teresa Runggaldier",
+          "country": "ITA",
+          "points": 13
+        },
+        {
+          "pos": 27,
+          "name": "Nadia Delago",
+          "country": "ITA",
+          "points": 12
+        },
+        {
+          "pos": 28,
+          "name": "Jasmina Suter",
+          "country": "SUI",
+          "points": 9
+        },
+        {
+          "pos": 28,
+          "name": "Carmen Spielberger",
+          "country": "AUT",
+          "points": 9
+        },
+        {
+          "pos": 30,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "points": 7
+        }
+      ],
+      "Super-G": [
+        {
+          "pos": 1,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "points": 160
+        },
+        {
+          "pos": 2,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "points": 116
+        },
+        {
+          "pos": 3,
+          "name": "Lauren Macuga",
+          "country": "USA",
+          "points": 106
+        },
+        {
+          "pos": 4,
+          "name": "Cornelia Huetter",
+          "country": "AUT",
+          "points": 80
+        },
+        {
+          "pos": 4,
+          "name": "Corinne Suter",
+          "country": "SUI",
+          "points": 80
+        },
+        {
+          "pos": 6,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "points": 74
+        },
+        {
+          "pos": 7,
+          "name": "Laura Pirovano",
+          "country": "ITA",
+          "points": 72
+        },
+        {
+          "pos": 8,
+          "name": "Ariane Raedler",
+          "country": "AUT",
+          "points": 60
+        },
+        {
+          "pos": 8,
+          "name": "Jacqueline Wiles",
+          "country": "USA",
+          "points": 60
+        },
+        {
+          "pos": 10,
+          "name": "HURT A J",
+          "country": "USA",
+          "points": 58
+        },
+        {
+          "pos": 11,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "points": 55
+        },
+        {
+          "pos": 12,
+          "name": "Ricarda Haaser",
+          "country": "AUT",
+          "points": 54
+        },
+        {
+          "pos": 12,
+          "name": "Kajsa Vickhoff Lie",
+          "country": "NOR",
+          "points": 54
+        },
+        {
+          "pos": 14,
+          "name": "Stefanie Grob",
+          "country": "SUI",
+          "points": 50
+        },
+        {
+          "pos": 15,
+          "name": "Roberta Melesi",
+          "country": "ITA",
+          "points": 48
+        },
+        {
+          "pos": 16,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "points": 40
+        },
+        {
+          "pos": 17,
+          "name": "Breezy Johnson",
+          "country": "USA",
+          "points": 32
+        },
+        {
+          "pos": 18,
+          "name": "Keely Cashman",
+          "country": "USA",
+          "points": 30
+        },
+        {
+          "pos": 19,
+          "name": "Stephanie Brunner",
+          "country": "AUT",
+          "points": 28
+        },
+        {
+          "pos": 20,
+          "name": "Nadine Fest",
+          "country": "AUT",
+          "points": 25
+        },
+        {
+          "pos": 21,
+          "name": "Elena Curtoni",
+          "country": "ITA",
+          "points": 24
+        },
+        {
+          "pos": 22,
+          "name": "Kira Weidle-Winkelmann",
+          "country": "GER",
+          "points": 23
+        },
+        {
+          "pos": 23,
+          "name": "Ester Ledecka",
+          "country": "CZE",
+          "points": 19
+        },
+        {
+          "pos": 24,
+          "name": "Nicol Delago",
+          "country": "ITA",
+          "points": 15
+        },
+        {
+          "pos": 24,
+          "name": "Jasmina Suter",
+          "country": "SUI",
+          "points": 15
+        },
+        {
+          "pos": 26,
+          "name": "Magdalena Egger",
+          "country": "AUT",
+          "points": 12
+        },
+        {
+          "pos": 27,
+          "name": "Teresa Runggaldier",
+          "country": "ITA",
+          "points": 11
+        },
+        {
+          "pos": 28,
+          "name": "Nina Ortlieb",
+          "country": "AUT",
+          "points": 10
+        },
+        {
+          "pos": 29,
+          "name": "Marte Monsen",
+          "country": "NOR",
+          "points": 7
+        },
+        {
+          "pos": 30,
+          "name": "Anna Schilcher",
+          "country": "AUT",
+          "points": 5
+        }
+      ],
+      "Gigante": [
+        {
+          "pos": 1,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "points": 160
+        },
+        {
+          "pos": 2,
+          "name": "Alice Robinson",
+          "country": "NZL",
+          "points": 132
+        },
+        {
+          "pos": 3,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "points": 116
+        },
+        {
+          "pos": 4,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "points": 106
+        },
+        {
+          "pos": 5,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "points": 86
+        },
+        {
+          "pos": 6,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "points": 85
+        },
+        {
+          "pos": 7,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "points": 74
+        },
+        {
+          "pos": 8,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "points": 72
+        },
+        {
+          "pos": 9,
+          "name": "Asja Zenere",
+          "country": "ITA",
+          "points": 59
+        },
+        {
+          "pos": 10,
+          "name": "Maryna Gasienica-Daniel",
+          "country": "POL",
+          "points": 51
+        },
+        {
+          "pos": 11,
+          "name": "Franziska Gritsch",
+          "country": "AUT",
+          "points": 42
+        },
+        {
+          "pos": 12,
+          "name": "Jana Fritz",
+          "country": "GER",
+          "points": 40
+        },
+        {
+          "pos": 12,
+          "name": "Thea Louise Stjernesund",
+          "country": "NOR",
+          "points": 40
+        },
+        {
+          "pos": 14,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "points": 37
+        },
+        {
+          "pos": 15,
+          "name": "Mina Fuerst Holtmann",
+          "country": "NOR",
+          "points": 35
+        },
+        {
+          "pos": 16,
+          "name": "Nina O'Brien",
+          "country": "USA",
+          "points": 33
+        },
+        {
+          "pos": 17,
+          "name": "Sophie Mathiou",
+          "country": "ITA",
+          "points": 32
+        },
+        {
+          "pos": 18,
+          "name": "HURT A J",
+          "country": "USA",
+          "points": 28
+        },
+        {
+          "pos": 19,
+          "name": "Estelle Alphand",
+          "country": "SWE",
+          "points": 22
+        },
+        {
+          "pos": 20,
+          "name": "Elisabeth Bocock",
+          "country": "USA",
+          "points": 18
+        },
+        {
+          "pos": 21,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "points": 17
+        },
+        {
+          "pos": 22,
+          "name": "Dania Allenbach",
+          "country": "SUI",
+          "points": 16
+        },
+        {
+          "pos": 22,
+          "name": "Hilma Loevblom",
+          "country": "SWE",
+          "points": 16
+        },
+        {
+          "pos": 24,
+          "name": "Marta Bassino",
+          "country": "ITA",
+          "points": 15
+        },
+        {
+          "pos": 25,
+          "name": "Britt Richardson",
+          "country": "CAN",
+          "points": 14
+        },
+        {
+          "pos": 26,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "points": 13
+        },
+        {
+          "pos": 27,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "points": 12
+        },
+        {
+          "pos": 27,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "points": 12
+        },
+        {
+          "pos": 29,
+          "name": "Sofia Goggia",
+          "country": "ITA",
+          "points": 9
+        },
+        {
+          "pos": 30,
+          "name": "Petra Vlhova",
+          "country": "SVK",
+          "points": 8
+        }
+      ],
+      "Slalom": [
+        {
+          "pos": 1,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "points": 260
+        },
+        {
+          "pos": 2,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "points": 169
+        },
+        {
+          "pos": 3,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "points": 168
+        },
+        {
+          "pos": 4,
+          "name": "Sara Hector",
+          "country": "SWE",
+          "points": 145
+        },
+        {
+          "pos": 5,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "points": 137
+        },
+        {
+          "pos": 6,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "points": 110
+        },
+        {
+          "pos": 7,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "points": 100
+        },
+        {
+          "pos": 8,
+          "name": "HURT A J",
+          "country": "USA",
+          "points": 95
+        },
+        {
+          "pos": 9,
+          "name": "Hanna Aronsson Elfman",
+          "country": "SWE",
+          "points": 94
+        },
+        {
+          "pos": 10,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "points": 86
+        },
+        {
+          "pos": 11,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "points": 69
+        },
+        {
+          "pos": 12,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "points": 60
+        },
+        {
+          "pos": 12,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "points": 60
+        },
+        {
+          "pos": 14,
+          "name": "Dzenifera Germane",
+          "country": "LAT",
+          "points": 57
+        },
+        {
+          "pos": 15,
+          "name": "Neja Dvornik",
+          "country": "SLO",
+          "points": 45
+        },
+        {
+          "pos": 16,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "points": 44
+        },
+        {
+          "pos": 17,
+          "name": "Aline Hoepli",
+          "country": "SUI",
+          "points": 43
+        },
+        {
+          "pos": 18,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "points": 40
+        },
+        {
+          "pos": 19,
+          "name": "Madison Hoffman",
+          "country": "AUS",
+          "points": 32
+        },
+        {
+          "pos": 20,
+          "name": "Eliane Christen",
+          "country": "SUI",
+          "points": 30
+        },
+        {
+          "pos": 21,
+          "name": "Katharina Huber",
+          "country": "AUT",
+          "points": 29
+        },
+        {
+          "pos": 22,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "points": 26
+        },
+        {
+          "pos": 23,
+          "name": "Cornelia Oehlund",
+          "country": "SWE",
+          "points": 25
+        },
+        {
+          "pos": 24,
+          "name": "Caitlin Mcfarlane",
+          "country": "FRA",
+          "points": 23
+        },
+        {
+          "pos": 24,
+          "name": "Katie Hensien",
+          "country": "USA",
+          "points": 23
+        },
+        {
+          "pos": 26,
+          "name": "Charlotte Lingg",
+          "country": "LIE",
+          "points": 19
+        },
+        {
+          "pos": 27,
+          "name": "Selina Egloff",
+          "country": "SUI",
+          "points": 16
+        },
+        {
+          "pos": 28,
+          "name": "Petra Vlhova",
+          "country": "SVK",
+          "points": 15
+        },
+        {
+          "pos": 29,
+          "name": "Franziska Gritsch",
+          "country": "AUT",
+          "points": 13
+        },
+        {
+          "pos": 30,
+          "name": "Lisa Hoerhager",
+          "country": "AUT",
+          "points": 12
+        }
+      ]
+    }
+  }
+}
