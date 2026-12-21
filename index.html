@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#0b2545" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>Coppa del Mondo Sci</title>
   <style>
     :root {
-      --bg: #f1f5f9;
+      --bg: #eaf2f8;
       --surface: #ffffff;
-      --primary: #0f172a;
-      --accent: #0284c7;
+      --primary: #0b2545;
+      --primary-light: #174978;
+      --accent: #0369a1;
       --accent-soft: #e0f2fe;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --text: #0f2035;
+      --muted: #425a72;
+      --border: #d5e3ef;
       --badge-dh: #b91c1c;
       --badge-sg: #c2410c;
       --badge-gs: #0369a1;
@@ -29,28 +30,48 @@
     body {
       margin: 0;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      background:
+        radial-gradient(circle at 85% 0%, rgba(186, 230, 253, 0.55) 0%, rgba(234, 242, 248, 0) 48%),
+        var(--bg);
       color: var(--text);
-      padding-bottom: 84px;
+      padding-bottom: 92px;
+      min-height: 100vh;
     }
     header {
-      background: var(--primary);
+      background: linear-gradient(135deg, #0b2545 0%, #154373 60%, #1d5f94 100%);
       color: #fff;
-      padding: 16px 16px 14px;
+      padding: 18px 16px 22px;
       position: sticky;
       top: 0;
       z-index: 20;
+      overflow: hidden;
+      box-shadow: 0 3px 12px rgba(11, 37, 69, 0.16);
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 16px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 24' preserveAspectRatio='none'%3E%3Cpath d='M0,24 L0,18 L70,8 L145,19 L235,4 L315,17 L405,6 L485,18 L565,7 L640,16 L640,24 Z' fill='%23eaf2f8' opacity='0.22'/%3E%3Cpath d='M0,24 L0,21 L95,12 L190,22 L295,10 L390,20 L510,11 L640,20 L640,24 Z' fill='%23eaf2f8'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      pointer-events: none;
     }
     header h1 {
       margin: 0;
       font-size: 21px;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 7px;
     }
     header p {
       margin: 4px 0 0;
       font-size: 13px;
-      color: #cbd5e1;
+      color: #dbeafe;
     }
     .container {
       max-width: 640px;
@@ -72,11 +93,13 @@
       font-size: 15px;
       font-weight: 700;
       cursor: pointer;
+      box-shadow: 0 1px 3px rgba(11, 37, 69, 0.06);
     }
     .pill.active {
-      background: var(--accent);
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
       color: #fff;
-      border-color: var(--accent);
+      border-color: #0369a1;
+      box-shadow: 0 3px 8px rgba(3, 105, 161, 0.25);
     }
     .subtabs {
       display: flex;
@@ -116,6 +139,7 @@
       text-align: left;
       font: inherit;
       color: inherit;
+      box-shadow: 0 2px 8px rgba(11, 37, 69, 0.06);
     }
     .card.clickable {
       cursor: pointer;
@@ -229,7 +253,7 @@
       font-size: 15px;
     }
     th {
-      background: #f8fafc;
+      background: #f0f6fb;
       font-size: 12px;
       color: var(--muted);
       text-transform: uppercase;
@@ -245,24 +269,32 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: var(--surface);
-      border-top: 1px solid var(--border);
+      background: #0b2545;
+      border-top: 2px solid #1d5f94;
+      box-shadow: 0 -4px 16px rgba(11, 37, 69, 0.2);
       display: flex;
-      height: 66px;
+      gap: 8px;
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px));
       z-index: 30;
     }
     nav button {
       flex: 1;
-      border: none;
-      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.07);
       font-size: 15px;
       font-weight: 700;
-      color: var(--muted);
+      color: #e2e8f0;
+      padding: 12px 10px;
       cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
     }
     nav button.active {
-      color: var(--accent);
-      background: var(--accent-soft);
+      color: #0b2545;
+      background: #e0f2fe;
+      border-color: #7dd3fc;
+      font-weight: 800;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
     }
     .empty {
       text-align: center;
@@ -289,7 +321,7 @@
       background: rgba(15, 23, 42, 0.55);
     }
     .modal-head {
-      background: var(--primary);
+      background: linear-gradient(135deg, #0b2545 0%, #154373 100%);
       color: #fff;
       padding: 16px;
       display: flex;
@@ -343,7 +375,7 @@
 </head>
 <body>
   <header>
-    <h1>Coppa del Mondo Sci</h1>
+    <h1>⛷️ Coppa del Mondo Sci</h1>
     <p id="subtitle">Caricamento dati...</p>
   </header>
 
@@ -505,11 +537,12 @@
         upd ? `Stagione ${season} · Agg. ${upd}` : `Stagione ${season}`;
 
       if (currentView === 'calendar') {
+        const hasRealResults = r => r.status === 'completed' && Array.isArray(r.results) && r.results.length > 0;
         let list = APP_DATA.calendar.filter(r => r.gender === currentGender);
         if (currentCalFilter === 'upcoming') {
-          list = list.filter(r => r.status !== 'completed');
+          list = list.filter(r => !hasRealResults(r));
         } else {
-          list = list.filter(r => r.status === 'completed').reverse();
+          list = list.filter(r => hasRealResults(r)).reverse();
         }
 
         const container = document.getElementById('calendar-list');

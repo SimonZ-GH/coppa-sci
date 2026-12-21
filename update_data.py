@@ -196,6 +196,10 @@ def parse_race_results(session: requests.Session, results_url: str) -> list[dict
         cup_points_raw = texts[-1] if texts else ""
         cup_points = int(cup_points_raw) if cup_points_raw.isdigit() else 0
 
+        # Verifica minima che la riga contenga davvero un tempo di gara (evita liste di partenza)
+        if not re.search(r"\d[:.]\d{2}", total_time):
+            continue
+
         # Per il 1o classificato la colonna diff ripete il tempo totale
         time_display = total_time if rank == 1 else (diff_time or total_time)
 
@@ -263,20 +267,17 @@ def parse_event_races(
         # Disciplina (usa l'intero testo della riga, controllando prima 'Giant Slalom' di 'Slalom')
         disc_code, disc_label = parse_discipline(row_text)
 
-        # Status
+        # Status: su FIS "Data available" compare gia quando esce la lista di partenza!
+        # Consideriamo una gara "completed" solo se non e' futura e ha veri risultati salvati.
         status_titles = [
             (el.get("title") or "").strip().lower()
             for el in row.select(".status__item")
         ]
         cancelled = any(t == "cancelled" for t in status_titles) or "cancelled" in row_text.lower()
-        has_results = any("data available" in t for t in status_titles)
-
-        if cancelled:
-            status = "cancelled"
-        elif has_results:
-            status = "completed"
-        else:
-            status = "upcoming"
+        has_data_flag = any("data available" in t for t in status_titles)
+        has_official_results_text = "official results" in row_text.lower()
+        today_rome = datetime.now(ROME_TZ).strftime("%Y-%m-%d")
+        is_future_date = date_str > today_rome
 
         # Link risultati e raceid
         res_link = row.select_one("a[href*='results.html']")
@@ -287,7 +288,13 @@ def parse_event_races(
         race_id = race_id_match.group(1) if race_id_match else f"{event['event_id']}-{date_str}-{gender}-{disc_code}"
 
         results: list[dict[str, Any]] = []
-        if status == "completed" and res_url:
+        should_fetch_results = (
+            not cancelled
+            and not is_future_date
+            and bool(res_url)
+            and (has_official_results_text or has_data_flag)
+        )
+        if should_fetch_results:
             if race_id in cached_results:
                 results = cached_results[race_id]
             else:
@@ -296,6 +303,13 @@ def parse_event_races(
                     results = parse_race_results(session, res_url)
                 except Exception as exc:
                     print(f"Avviso: errore risultati gara {race_id}: {exc}")
+
+        if cancelled:
+            status = "cancelled"
+        elif results and not is_future_date:
+            status = "completed"
+        else:
+            status = "upcoming"
 
         races.append(
             {
