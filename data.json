@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": "2026/2027",
-    "lastUpdated": "2026-12-21T17:43+01:00",
+    "lastUpdated": "2026-12-21T21:20+01:00",
     "source": "fis-ski.com"
   },
   "calendar": [
@@ -4806,7 +4806,7 @@
       "disciplineCode": "SL",
       "location": "Alta Badia",
       "country": "ITA",
-      "status": "completed",
+      "status": "upcoming",
       "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131714",
       "results": []
     },
@@ -4819,7 +4819,7 @@
       "disciplineCode": "SL",
       "location": "Courchevel",
       "country": "FRA",
-      "status": "completed",
+      "status": "upcoming",
       "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131607",
       "results": []
     },
