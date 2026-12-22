@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": "2026/2027",
-    "lastUpdated": "2026-12-21T21:20+01:00",
+    "lastUpdated": "2026-12-22T15:51+01:00",
     "source": "fis-ski.com"
   },
   "calendar": [
@@ -4806,9 +4806,226 @@
       "disciplineCode": "SL",
       "location": "Alta Badia",
       "country": "ITA",
-      "status": "upcoming",
+      "status": "completed",
       "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131714",
-      "results": []
+      "results": [
+        {
+          "pos": 1,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "time": "1:42.65",
+          "totalTime": "1:42.65",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Clement Noel",
+          "country": "FRA",
+          "time": "+0.48",
+          "totalTime": "1:43.13",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "time": "+0.56",
+          "totalTime": "1:43.21",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "time": "+0.64",
+          "totalTime": "1:43.29",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Paco Rassat",
+          "country": "FRA",
+          "time": "+0.79",
+          "totalTime": "1:43.44",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "time": "+1.11",
+          "totalTime": "1:43.76",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Lucas Pinheiro Braathen",
+          "country": "BRA",
+          "time": "+1.39",
+          "totalTime": "1:44.04",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Gustav Wissting",
+          "country": "SWE",
+          "time": "+1.53",
+          "totalTime": "1:44.18",
+          "points": 32
+        },
+        {
+          "pos": 8,
+          "name": "Ramon Zenhaeusern",
+          "country": "SUI",
+          "time": "+1.53",
+          "totalTime": "1:44.18",
+          "points": 32
+        },
+        {
+          "pos": 10,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "time": "+1.60",
+          "totalTime": "1:44.25",
+          "points": 26
+        },
+        {
+          "pos": 11,
+          "name": "Victor Muffat-Jeandet",
+          "country": "FRA",
+          "time": "+1.91",
+          "totalTime": "1:44.56",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Daniel Yule",
+          "country": "SUI",
+          "time": "+1.97",
+          "totalTime": "1:44.62",
+          "points": 22
+        },
+        {
+          "pos": 13,
+          "name": "Billy Major",
+          "country": "GBR",
+          "time": "+1.99",
+          "totalTime": "1:44.64",
+          "points": 20
+        },
+        {
+          "pos": 14,
+          "name": "Hugo Desgrippes",
+          "country": "FRA",
+          "time": "+2.03",
+          "totalTime": "1:44.68",
+          "points": 18
+        },
+        {
+          "pos": 14,
+          "name": "Michael Matt",
+          "country": "AUT",
+          "time": "+2.03",
+          "totalTime": "1:44.68",
+          "points": 18
+        },
+        {
+          "pos": 16,
+          "name": "Auguste Aulnette",
+          "country": "FRA",
+          "time": "+2.10",
+          "totalTime": "1:44.75",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Steven Amiez",
+          "country": "FRA",
+          "time": "+2.13",
+          "totalTime": "1:44.78",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "time": "+2.20",
+          "totalTime": "1:44.85",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Jett Seymour",
+          "country": "USA",
+          "time": "+2.32",
+          "totalTime": "1:44.97",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "time": "+2.33",
+          "totalTime": "1:44.98",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "time": "+2.34",
+          "totalTime": "1:44.99",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Alexander Steen Olsen",
+          "country": "NOR",
+          "time": "+2.45",
+          "totalTime": "1:45.10",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Laurie Taylor",
+          "country": "GBR",
+          "time": "+2.50",
+          "totalTime": "1:45.15",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Fabio Gstrein",
+          "country": "AUT",
+          "time": "+2.78",
+          "totalTime": "1:45.43",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Johannes Strolz",
+          "country": "AUT",
+          "time": "+3.14",
+          "totalTime": "1:45.79",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Samuel Kolega",
+          "country": "CRO",
+          "time": "+3.17",
+          "totalTime": "1:45.82",
+          "points": 5
+        },
+        {
+          "pos": 27,
+          "name": "Linus Strasser",
+          "country": "GER",
+          "time": "+3.21",
+          "totalTime": "1:45.86",
+          "points": 4
+        }
+      ]
     },
     {
       "id": "131607",
@@ -5546,7 +5763,7 @@
           "pos": 1,
           "name": "Lucas Pinheiro Braathen",
           "country": "BRA",
-          "points": 680
+          "points": 716
         },
         {
           "pos": 2,
@@ -5558,7 +5775,7 @@
           "pos": 3,
           "name": "Loic Meillard",
           "country": "SUI",
-          "points": 380
+          "points": 480
         },
         {
           "pos": 4,
@@ -5582,145 +5799,145 @@
           "pos": 7,
           "name": "Atle Lie Mcgrath",
           "country": "NOR",
-          "points": 184
+          "points": 224
         },
         {
           "pos": 8,
-          "name": "River Radamus",
-          "country": "USA",
-          "points": 170
+          "name": "Clement Noel",
+          "country": "FRA",
+          "points": 184
         },
         {
           "pos": 9,
           "name": "Alex Vinatzer",
           "country": "ITA",
-          "points": 168
+          "points": 179
         },
         {
           "pos": 10,
+          "name": "Henrik Kristoffersen",
+          "country": "NOR",
+          "points": 172
+        },
+        {
+          "pos": 11,
+          "name": "River Radamus",
+          "country": "USA",
+          "points": 170
+        },
+        {
+          "pos": 12,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "points": 167
+        },
+        {
+          "pos": 13,
           "name": "Anton Grammel",
           "country": "GER",
           "points": 152
         },
         {
-          "pos": 10,
+          "pos": 13,
           "name": "Joshua Sturm",
           "country": "AUT",
           "points": 152
         },
         {
-          "pos": 12,
+          "pos": 15,
           "name": "Vincent Kriechmayr",
           "country": "AUT",
           "points": 142
         },
         {
-          "pos": 13,
+          "pos": 16,
           "name": "Leo Anguenot",
           "country": "FRA",
           "points": 135
         },
         {
-          "pos": 14,
+          "pos": 17,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "points": 132
+        },
+        {
+          "pos": 18,
           "name": "Eirik Hystad Solberg",
           "country": "NOR",
           "points": 124
         },
         {
-          "pos": 15,
+          "pos": 19,
           "name": "Timon Haugan",
           "country": "NOR",
           "points": 123
         },
         {
-          "pos": 16,
-          "name": "Fabian Ax Swartz",
-          "country": "SWE",
-          "points": 122
-        },
-        {
-          "pos": 16,
-          "name": "Henrik Kristoffersen",
-          "country": "NOR",
-          "points": 122
-        },
-        {
-          "pos": 18,
+          "pos": 20,
           "name": "Dominik Paris",
           "country": "ITA",
           "points": 121
         },
         {
-          "pos": 19,
+          "pos": 21,
           "name": "Fabian Gratz",
           "country": "GER",
           "points": 113
         },
         {
-          "pos": 20,
+          "pos": 22,
           "name": "Franjo Von Allmen",
           "country": "SUI",
           "points": 110
         },
         {
-          "pos": 21,
-          "name": "Eduard Hallberg",
-          "country": "FIN",
+          "pos": 23,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "points": 108
+        },
+        {
+          "pos": 23,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "points": 108
+        },
+        {
+          "pos": 25,
+          "name": "Paco Rassat",
+          "country": "FRA",
           "points": 107
         },
         {
-          "pos": 22,
-          "name": "Clement Noel",
+          "pos": 26,
+          "name": "Victor Muffat-Jeandet",
           "country": "FRA",
           "points": 104
         },
         {
-          "pos": 23,
+          "pos": 27,
           "name": "Thibaut Favrot",
           "country": "FRA",
           "points": 100
         },
         {
-          "pos": 24,
+          "pos": 28,
           "name": "Stefan Rogentin",
           "country": "SUI",
           "points": 97
         },
         {
-          "pos": 25,
-          "name": "Armand Marchant",
-          "country": "BEL",
-          "points": 95
-        },
-        {
-          "pos": 25,
+          "pos": 29,
           "name": "Ryan Cochran-Siegle",
           "country": "USA",
           "points": 95
         },
         {
-          "pos": 27,
+          "pos": 30,
           "name": "Sam Maes",
           "country": "BEL",
           "points": 89
-        },
-        {
-          "pos": 28,
-          "name": "Mattia Casse",
-          "country": "ITA",
-          "points": 86
-        },
-        {
-          "pos": 29,
-          "name": "Tanguy Nef",
-          "country": "SUI",
-          "points": 82
-        },
-        {
-          "pos": 30,
-          "name": "Victor Muffat-Jeandet",
-          "country": "FRA",
-          "points": 80
         }
       ],
       "Discesa": [
@@ -6274,181 +6491,181 @@
           "pos": 1,
           "name": "Lucas Pinheiro Braathen",
           "country": "BRA",
-          "points": 200
+          "points": 236
         },
         {
           "pos": 2,
-          "name": "Fabian Ax Swartz",
-          "country": "SWE",
-          "points": 122
+          "name": "Clement Noel",
+          "country": "FRA",
+          "points": 184
         },
         {
           "pos": 3,
+          "name": "Loic Meillard",
+          "country": "SUI",
+          "points": 171
+        },
+        {
+          "pos": 4,
+          "name": "Eduard Hallberg",
+          "country": "FIN",
+          "points": 152
+        },
+        {
+          "pos": 5,
+          "name": "Fabian Ax Swartz",
+          "country": "SWE",
+          "points": 132
+        },
+        {
+          "pos": 6,
+          "name": "Atle Lie Mcgrath",
+          "country": "NOR",
+          "points": 126
+        },
+        {
+          "pos": 7,
           "name": "Timon Haugan",
           "country": "NOR",
           "points": 113
         },
         {
-          "pos": 4,
-          "name": "Clement Noel",
+          "pos": 8,
+          "name": "Tanguy Nef",
+          "country": "SUI",
+          "points": 108
+        },
+        {
+          "pos": 8,
+          "name": "Armand Marchant",
+          "country": "BEL",
+          "points": 108
+        },
+        {
+          "pos": 10,
+          "name": "Paco Rassat",
+          "country": "FRA",
+          "points": 107
+        },
+        {
+          "pos": 11,
+          "name": "Victor Muffat-Jeandet",
           "country": "FRA",
           "points": 104
         },
         {
-          "pos": 5,
-          "name": "Armand Marchant",
-          "country": "BEL",
-          "points": 95
-        },
-        {
-          "pos": 6,
-          "name": "Eduard Hallberg",
-          "country": "FIN",
-          "points": 92
-        },
-        {
-          "pos": 7,
-          "name": "Atle Lie Mcgrath",
+          "pos": 12,
+          "name": "Henrik Kristoffersen",
           "country": "NOR",
-          "points": 86
+          "points": 102
         },
         {
-          "pos": 8,
-          "name": "Tanguy Nef",
-          "country": "SUI",
-          "points": 82
+          "pos": 13,
+          "name": "Michael Matt",
+          "country": "AUT",
+          "points": 87
         },
         {
-          "pos": 9,
+          "pos": 14,
           "name": "Eirik Hystad Solberg",
           "country": "NOR",
           "points": 80
         },
         {
-          "pos": 9,
-          "name": "Victor Muffat-Jeandet",
-          "country": "FRA",
-          "points": 80
-        },
-        {
-          "pos": 11,
-          "name": "Loic Meillard",
-          "country": "SUI",
-          "points": 71
-        },
-        {
-          "pos": 12,
-          "name": "Michael Matt",
-          "country": "AUT",
-          "points": 69
-        },
-        {
-          "pos": 12,
+          "pos": 15,
           "name": "Samuel Kolega",
           "country": "CRO",
-          "points": 69
-        },
-        {
-          "pos": 14,
-          "name": "Paco Rassat",
-          "country": "FRA",
-          "points": 62
+          "points": 74
         },
         {
           "pos": 15,
-          "name": "Laurie Taylor",
-          "country": "GBR",
-          "points": 61
-        },
-        {
-          "pos": 16,
-          "name": "Alex Vinatzer",
-          "country": "ITA",
-          "points": 60
-        },
-        {
-          "pos": 17,
-          "name": "Henrik Kristoffersen",
-          "country": "NOR",
-          "points": 52
-        },
-        {
-          "pos": 17,
           "name": "Daniel Yule",
           "country": "SUI",
-          "points": 52
+          "points": 74
+        },
+        {
+          "pos": 17,
+          "name": "Alex Vinatzer",
+          "country": "ITA",
+          "points": 71
+        },
+        {
+          "pos": 18,
+          "name": "Laurie Taylor",
+          "country": "GBR",
+          "points": 69
         },
         {
           "pos": 19,
           "name": "Auguste Aulnette",
           "country": "FRA",
-          "points": 49
+          "points": 64
         },
         {
           "pos": 20,
-          "name": "Joshua Sturm",
-          "country": "AUT",
-          "points": 48
+          "name": "Steven Amiez",
+          "country": "FRA",
+          "points": 56
         },
         {
           "pos": 21,
           "name": "Johannes Strolz",
           "country": "AUT",
-          "points": 45
+          "points": 51
         },
         {
           "pos": 22,
-          "name": "Linus Strasser",
-          "country": "GER",
-          "points": 44
+          "name": "Jett Seymour",
+          "country": "USA",
+          "points": 50
         },
         {
           "pos": 23,
-          "name": "Steven Amiez",
-          "country": "FRA",
-          "points": 42
+          "name": "Joshua Sturm",
+          "country": "AUT",
+          "points": 48
         },
         {
-          "pos": 24,
-          "name": "Jett Seymour",
-          "country": "USA",
-          "points": 38
+          "pos": 23,
+          "name": "Linus Strasser",
+          "country": "GER",
+          "points": 48
         },
         {
           "pos": 25,
+          "name": "Gustav Wissting",
+          "country": "SWE",
+          "points": 46
+        },
+        {
+          "pos": 26,
+          "name": "Billy Major",
+          "country": "GBR",
+          "points": 36
+        },
+        {
+          "pos": 27,
           "name": "Oscar Andreas Sandvik",
           "country": "NOR",
           "points": 34
         },
         {
-          "pos": 26,
+          "pos": 28,
+          "name": "Fabio Gstrein",
+          "country": "AUT",
+          "points": 33
+        },
+        {
+          "pos": 29,
+          "name": "Ramon Zenhaeusern",
+          "country": "SUI",
+          "points": 32
+        },
+        {
+          "pos": 30,
           "name": "Albert Popov",
           "country": "BUL",
           "points": 26
-        },
-        {
-          "pos": 26,
-          "name": "Fabio Gstrein",
-          "country": "AUT",
-          "points": 26
-        },
-        {
-          "pos": 28,
-          "name": "Tobias Kastlunger",
-          "country": "ITA",
-          "points": 25
-        },
-        {
-          "pos": 29,
-          "name": "Hans Grahl-Madsen",
-          "country": "NOR",
-          "points": 18
-        },
-        {
-          "pos": 29,
-          "name": "Shiro Aihara",
-          "country": "JPN",
-          "points": 18
         }
       ]
     },
