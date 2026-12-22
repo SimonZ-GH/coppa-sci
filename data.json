@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": "2026/2027",
-    "lastUpdated": "2026-12-22T15:51+01:00",
+    "lastUpdated": "2026-12-22T22:17+01:00",
     "source": "fis-ski.com"
   },
   "calendar": [
@@ -5036,9 +5036,218 @@
       "disciplineCode": "SL",
       "location": "Courchevel",
       "country": "FRA",
-      "status": "upcoming",
+      "status": "completed",
       "resultsUrl": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131607",
-      "results": []
+      "results": [
+        {
+          "pos": 1,
+          "name": "Lara Colturi",
+          "country": "ALB",
+          "time": "1:36.12",
+          "totalTime": "1:36.12",
+          "points": 100
+        },
+        {
+          "pos": 2,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "time": "+1.07",
+          "totalTime": "1:37.19",
+          "points": 80
+        },
+        {
+          "pos": 3,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "time": "+1.15",
+          "totalTime": "1:37.27",
+          "points": 60
+        },
+        {
+          "pos": 4,
+          "name": "Emma Aicher",
+          "country": "GER",
+          "time": "+1.18",
+          "totalTime": "1:37.30",
+          "points": 50
+        },
+        {
+          "pos": 5,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "time": "+1.28",
+          "totalTime": "1:37.40",
+          "points": 45
+        },
+        {
+          "pos": 6,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "time": "+1.43",
+          "totalTime": "1:37.55",
+          "points": 40
+        },
+        {
+          "pos": 7,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "time": "+1.45",
+          "totalTime": "1:37.57",
+          "points": 36
+        },
+        {
+          "pos": 8,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "time": "+1.54",
+          "totalTime": "1:37.66",
+          "points": 32
+        },
+        {
+          "pos": 9,
+          "name": "Dzenifera Germane",
+          "country": "LAT",
+          "time": "+1.67",
+          "totalTime": "1:37.79",
+          "points": 29
+        },
+        {
+          "pos": 9,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "time": "+1.67",
+          "totalTime": "1:37.79",
+          "points": 29
+        },
+        {
+          "pos": 11,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "time": "+1.91",
+          "totalTime": "1:38.03",
+          "points": 24
+        },
+        {
+          "pos": 12,
+          "name": "Selina Egloff",
+          "country": "SUI",
+          "time": "+1.93",
+          "totalTime": "1:38.05",
+          "points": 22
+        },
+        {
+          "pos": 12,
+          "name": "Anna Trocker",
+          "country": "ITA",
+          "time": "+1.93",
+          "totalTime": "1:38.05",
+          "points": 22
+        },
+        {
+          "pos": 14,
+          "name": "Caitlin Mcfarlane",
+          "country": "FRA",
+          "time": "+2.27",
+          "totalTime": "1:38.39",
+          "points": 18
+        },
+        {
+          "pos": 15,
+          "name": "Marta Rossetti",
+          "country": "ITA",
+          "time": "+2.31",
+          "totalTime": "1:38.43",
+          "points": 16
+        },
+        {
+          "pos": 16,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "time": "+2.35",
+          "totalTime": "1:38.47",
+          "points": 15
+        },
+        {
+          "pos": 17,
+          "name": "Petra Vlhova",
+          "country": "SVK",
+          "time": "+2.37",
+          "totalTime": "1:38.49",
+          "points": 14
+        },
+        {
+          "pos": 18,
+          "name": "Alice Pazzaglia",
+          "country": "ITA",
+          "time": "+2.44",
+          "totalTime": "1:38.56",
+          "points": 13
+        },
+        {
+          "pos": 19,
+          "name": "Emilia Mondinelli",
+          "country": "ITA",
+          "time": "+2.52",
+          "totalTime": "1:38.64",
+          "points": 12
+        },
+        {
+          "pos": 20,
+          "name": "Andreja Slokar",
+          "country": "SLO",
+          "time": "+2.53",
+          "totalTime": "1:38.65",
+          "points": 11
+        },
+        {
+          "pos": 21,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "time": "+2.65",
+          "totalTime": "1:38.77",
+          "points": 10
+        },
+        {
+          "pos": 22,
+          "name": "Katharina Huber",
+          "country": "AUT",
+          "time": "+2.69",
+          "totalTime": "1:38.81",
+          "points": 9
+        },
+        {
+          "pos": 23,
+          "name": "Madison Hoffman",
+          "country": "AUS",
+          "time": "+2.79",
+          "totalTime": "1:38.91",
+          "points": 8
+        },
+        {
+          "pos": 24,
+          "name": "Eliane Christen",
+          "country": "SUI",
+          "time": "+2.97",
+          "totalTime": "1:39.09",
+          "points": 7
+        },
+        {
+          "pos": 25,
+          "name": "Laurence St-Germain",
+          "country": "CAN",
+          "time": "+3.41",
+          "totalTime": "1:39.53",
+          "points": 6
+        },
+        {
+          "pos": 26,
+          "name": "Natalie Falch",
+          "country": "AUT",
+          "time": "+3.51",
+          "totalTime": "1:39.63",
+          "points": 5
+        }
+      ]
     },
     {
       "id": "131715",
@@ -6675,181 +6884,181 @@
           "pos": 1,
           "name": "Lara Colturi",
           "country": "ALB",
-          "points": 366
+          "points": 466
         },
         {
           "pos": 2,
           "name": "Emma Aicher",
           "country": "GER",
-          "points": 290
+          "points": 340
         },
         {
           "pos": 3,
+          "name": "Camille Rast",
+          "country": "SUI",
+          "points": 334
+        },
+        {
+          "pos": 4,
           "name": "Cornelia Huetter",
           "country": "AUT",
           "points": 280
         },
         {
-          "pos": 4,
+          "pos": 5,
           "name": "Sofia Goggia",
           "country": "ITA",
           "points": 279
         },
         {
-          "pos": 5,
-          "name": "Camille Rast",
-          "country": "SUI",
-          "points": 254
+          "pos": 6,
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "points": 233
         },
         {
-          "pos": 6,
+          "pos": 7,
           "name": "Mikaela Shiffrin",
           "country": "USA",
           "points": 231
         },
         {
-          "pos": 6,
+          "pos": 7,
           "name": "Sara Hector",
           "country": "SWE",
           "points": 231
         },
         {
-          "pos": 8,
+          "pos": 9,
           "name": "Alice Robinson",
           "country": "NZL",
           "points": 219
         },
         {
-          "pos": 9,
-          "name": "Paula Moltzan",
-          "country": "USA",
-          "points": 204
+          "pos": 10,
+          "name": "Zrinka Ljutic",
+          "country": "CRO",
+          "points": 214
         },
         {
-          "pos": 10,
+          "pos": 11,
           "name": "Marta Bassino",
           "country": "ITA",
           "points": 185
         },
         {
-          "pos": 11,
+          "pos": 12,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "points": 182
+        },
+        {
+          "pos": 13,
           "name": "HURT A J",
           "country": "USA",
           "points": 181
         },
         {
-          "pos": 12,
-          "name": "Zrinka Ljutic",
-          "country": "CRO",
-          "points": 174
+          "pos": 14,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "points": 170
         },
         {
-          "pos": 13,
+          "pos": 15,
           "name": "Ester Ledecka",
           "country": "CZE",
           "points": 159
         },
         {
-          "pos": 14,
+          "pos": 16,
           "name": "Laura Pirovano",
           "country": "ITA",
           "points": 157
         },
         {
-          "pos": 15,
+          "pos": 17,
           "name": "Corinne Suter",
           "country": "SUI",
           "points": 140
         },
         {
-          "pos": 16,
+          "pos": 18,
           "name": "Lauren Macuga",
           "country": "USA",
           "points": 139
         },
         {
-          "pos": 17,
-          "name": "Anna Swenn Larsson",
-          "country": "SWE",
-          "points": 137
-        },
-        {
-          "pos": 18,
+          "pos": 19,
           "name": "Ariane Raedler",
           "country": "AUT",
           "points": 136
         },
         {
-          "pos": 19,
+          "pos": 20,
           "name": "Jacqueline Wiles",
           "country": "USA",
           "points": 122
         },
         {
           "pos": 20,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "points": 122
+        },
+        {
+          "pos": 22,
+          "name": "Lara Della Mea",
+          "country": "ITA",
+          "points": 121
+        },
+        {
+          "pos": 23,
           "name": "Ricarda Haaser",
           "country": "AUT",
           "points": 113
         },
         {
-          "pos": 21,
-          "name": "Katharina Truppe",
-          "country": "AUT",
-          "points": 110
-        },
-        {
-          "pos": 22,
+          "pos": 24,
           "name": "Hanna Aronsson Elfman",
           "country": "SWE",
           "points": 106
         },
         {
-          "pos": 22,
+          "pos": 24,
           "name": "Asja Zenere",
           "country": "ITA",
           "points": 106
         },
         {
-          "pos": 24,
-          "name": "Lara Della Mea",
-          "country": "ITA",
-          "points": 97
-        },
-        {
-          "pos": 25,
-          "name": "Marion Chevrier",
-          "country": "FRA",
+          "pos": 26,
+          "name": "Dzenifera Germane",
+          "country": "LAT",
           "points": 86
         },
         {
-          "pos": 26,
+          "pos": 27,
           "name": "Kajsa Vickhoff Lie",
           "country": "NOR",
           "points": 85
         },
         {
           "pos": 27,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "points": 85
+        },
+        {
+          "pos": 29,
           "name": "Kira Weidle-Winkelmann",
           "country": "GER",
           "points": 83
         },
         {
-          "pos": 28,
+          "pos": 30,
           "name": "Allison Mollin",
           "country": "USA",
           "points": 80
-        },
-        {
-          "pos": 29,
-          "name": "Stefanie Grob",
-          "country": "SUI",
-          "points": 71
-        },
-        {
-          "pos": 30,
-          "name": "Marie Lamure",
-          "country": "FRA",
-          "points": 69
         }
       ],
       "Discesa": [
@@ -7403,181 +7612,181 @@
           "pos": 1,
           "name": "Lara Colturi",
           "country": "ALB",
-          "points": 260
+          "points": 360
         },
         {
           "pos": 2,
           "name": "Camille Rast",
           "country": "SUI",
-          "points": 169
+          "points": 249
         },
         {
           "pos": 3,
           "name": "Emma Aicher",
           "country": "GER",
-          "points": 168
+          "points": 218
         },
         {
           "pos": 4,
+          "name": "Anna Swenn Larsson",
+          "country": "SWE",
+          "points": 182
+        },
+        {
+          "pos": 5,
+          "name": "Katharina Truppe",
+          "country": "AUT",
+          "points": 170
+        },
+        {
+          "pos": 6,
           "name": "Sara Hector",
           "country": "SWE",
           "points": 145
         },
         {
-          "pos": 5,
-          "name": "Anna Swenn Larsson",
-          "country": "SWE",
-          "points": 137
-        },
-        {
-          "pos": 6,
-          "name": "Katharina Truppe",
-          "country": "AUT",
-          "points": 110
-        },
-        {
           "pos": 7,
           "name": "Zrinka Ljutic",
           "country": "CRO",
-          "points": 100
+          "points": 140
         },
         {
           "pos": 8,
+          "name": "Marion Chevrier",
+          "country": "FRA",
+          "points": 122
+        },
+        {
+          "pos": 9,
           "name": "HURT A J",
           "country": "USA",
           "points": 95
         },
         {
-          "pos": 9,
+          "pos": 10,
           "name": "Hanna Aronsson Elfman",
           "country": "SWE",
           "points": 94
         },
         {
-          "pos": 10,
-          "name": "Marion Chevrier",
-          "country": "FRA",
-          "points": 86
-        },
-        {
           "pos": 11,
-          "name": "Marie Lamure",
-          "country": "FRA",
-          "points": 69
-        },
-        {
-          "pos": 12,
-          "name": "Mikaela Shiffrin",
-          "country": "USA",
-          "points": 60
+          "name": "Dzenifera Germane",
+          "country": "LAT",
+          "points": 86
         },
         {
           "pos": 12,
           "name": "Lara Della Mea",
           "country": "ITA",
-          "points": 60
+          "points": 84
+        },
+        {
+          "pos": 13,
+          "name": "Marie Lamure",
+          "country": "FRA",
+          "points": 79
         },
         {
           "pos": 14,
-          "name": "Dzenifera Germane",
-          "country": "LAT",
-          "points": 57
+          "name": "Paula Moltzan",
+          "country": "USA",
+          "points": 73
         },
         {
           "pos": 15,
+          "name": "Lena Duerr",
+          "country": "GER",
+          "points": 72
+        },
+        {
+          "pos": 16,
+          "name": "Mikaela Shiffrin",
+          "country": "USA",
+          "points": 60
+        },
+        {
+          "pos": 17,
           "name": "Neja Dvornik",
           "country": "SLO",
           "points": 45
         },
         {
-          "pos": 16,
-          "name": "Paula Moltzan",
-          "country": "USA",
-          "points": 44
-        },
-        {
-          "pos": 17,
+          "pos": 18,
           "name": "Aline Hoepli",
           "country": "SUI",
           "points": 43
         },
         {
-          "pos": 18,
-          "name": "Lena Duerr",
-          "country": "GER",
-          "points": 40
+          "pos": 19,
+          "name": "Wendy Holdener",
+          "country": "SUI",
+          "points": 41
         },
         {
           "pos": 19,
-          "name": "Madison Hoffman",
-          "country": "AUS",
-          "points": 32
-        },
-        {
-          "pos": 20,
-          "name": "Eliane Christen",
-          "country": "SUI",
-          "points": 30
+          "name": "Caitlin Mcfarlane",
+          "country": "FRA",
+          "points": 41
         },
         {
           "pos": 21,
-          "name": "Katharina Huber",
-          "country": "AUT",
-          "points": 29
+          "name": "Madison Hoffman",
+          "country": "AUS",
+          "points": 40
         },
         {
           "pos": 22,
-          "name": "Wendy Holdener",
+          "name": "Katharina Huber",
+          "country": "AUT",
+          "points": 38
+        },
+        {
+          "pos": 22,
+          "name": "Selina Egloff",
           "country": "SUI",
+          "points": 38
+        },
+        {
+          "pos": 24,
+          "name": "Eliane Christen",
+          "country": "SUI",
+          "points": 37
+        },
+        {
+          "pos": 25,
+          "name": "Petra Vlhova",
+          "country": "SVK",
+          "points": 29
+        },
+        {
+          "pos": 26,
+          "name": "Marta Rossetti",
+          "country": "ITA",
           "points": 26
         },
         {
-          "pos": 23,
+          "pos": 27,
           "name": "Cornelia Oehlund",
           "country": "SWE",
           "points": 25
         },
         {
-          "pos": 24,
-          "name": "Caitlin Mcfarlane",
-          "country": "FRA",
-          "points": 23
-        },
-        {
-          "pos": 24,
+          "pos": 28,
           "name": "Katie Hensien",
           "country": "USA",
           "points": 23
         },
         {
-          "pos": 26,
-          "name": "Charlotte Lingg",
-          "country": "LIE",
-          "points": 19
-        },
-        {
-          "pos": 27,
-          "name": "Selina Egloff",
-          "country": "SUI",
-          "points": 16
-        },
-        {
-          "pos": 28,
-          "name": "Petra Vlhova",
-          "country": "SVK",
-          "points": 15
-        },
-        {
           "pos": 29,
-          "name": "Franziska Gritsch",
-          "country": "AUT",
-          "points": 13
+          "name": "Anna Trocker",
+          "country": "ITA",
+          "points": 22
         },
         {
           "pos": 30,
-          "name": "Lisa Hoerhager",
-          "country": "AUT",
-          "points": 12
+          "name": "Charlotte Lingg",
+          "country": "LIE",
+          "points": 19
         }
       ]
     }
