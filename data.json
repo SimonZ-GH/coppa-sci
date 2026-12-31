@@ -1,7 +1,7 @@
 {
   "meta": {
     "season": "2026/2027",
-    "lastUpdated": "2026-12-30T22:54+01:00",
+    "lastUpdated": "2026-12-31T16:09+01:00",
     "source": "fis-ski.com"
   },
   "calendar": [
@@ -6830,7 +6830,7 @@
       "id": "135968",
       "gender": "M",
       "date": "2027-02-26",
-      "time": "--:--",
+      "time": "11:30",
       "discipline": "Discesa Libera",
       "disciplineCode": "DH",
       "location": "Saalbach",
